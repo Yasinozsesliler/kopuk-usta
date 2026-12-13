@@ -1,0 +1,13 @@
+SCREEN RECORDING: attached to this App Review Information (review-demo.mp4), captured on a physical iPhone running the latest iOS. It starts with launching the app and shows the typical flow: naming the shop, washing cars with touch gestures, shop management/upgrades, the scrap yard, the map, the in-app Store (paid content) and the main menu. The app has no accounts and no user-generated content.
+
+1) Purpose & audience: Köpük Usta is a casual car-wash and car-restoration simulation game for general audiences (age rating 9+). Players run a small car wash inherited from their father: they clean cars with touch gestures, restore scrap cars through mini-games, haggle at a scrap market, expand to new districts and cities, and can follow an optional story mode with dialogue choices. It provides a relaxing, offline game experience.
+
+2) How to use: No account or login is required. Launch the app, tap "OYNA", enter any shop name and tap "DÜKKANI AÇ". Swipe on the car to wash it; the on-screen tutorial guides the rest. Story mode: main menu > "Hikâye Modu". In-app purchases: in-game phone button (bottom right) > "Mağaza", or the ₺+ button on the main menu. Restore purchases: Menu > "Ayarlar" > "Satın alımları geri yükle" (also in the Store).
+
+3) External services: Google AdMob (rewarded and interstitial ads; Google UMP consent and Apple ATT prompt) and Apple StoreKit (in-app purchases). No backend server, no authentication, no AI services. Game data is stored only on the device.
+
+4) Regional differences: The app works the same in all regions. The UI is in Turkish. It is not distributed in China mainland.
+
+5) Regulated industry / third-party material: Not applicable. All cars, brands, characters and artwork are original/fictional.
+
+6) In-App Purchases: Non-consumables: Starter Pack (in-game cash + 1 free worker), Premium (permanent earnings bonus, cash, ad-free), Master Pack and Boss Pack (bundles of in-game cash, Golden Keys, workers; Boss Pack also removes ads), Luxury Showroom and Neon Tokyo themes (cosmetic). Consumables: small/medium/large in-game cash packs, 15/50/140 Golden Key packs, and "Usta Kartı", a season card that unlocks the current 30-day season's reward track and is valid until that season ends (stated on the purchase screen). Odds for the randomized Scrap Yard rewards are listed on the same screen.
