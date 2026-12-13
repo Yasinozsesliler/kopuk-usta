@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-      ASC_KEY_ID: 6KAFS3KCS9
+      ASC_KEY_ID: 7HQBFA9CPJ
       ASC_ISSUER_ID: 92538e79-b529-4f31-b67e-b78ad2429c3d
       VER: "1.0"
       BUILD: ${{ inputs.build }}
