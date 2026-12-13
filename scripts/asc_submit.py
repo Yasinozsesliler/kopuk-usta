@@ -31,6 +31,14 @@ if b['attributes'].get('usesNonExemptEncryption') is None:
 # 2) sürüm
 vs=req('GET',f'/v1/apps/{AID}/appStoreVersions',params={'filter[platform]':'IOS','limit':10})['data']
 v=next(x for x in vs if x['attributes']['versionString']==VER); VID=v['id']; print('version',VID,v['attributes']['appStoreState'])
+# Çin anakarası mağazasından çıkar (yeni uygulamalar için Çin uyumluluk formları istenmesin)
+try:
+    av=req('GET',f'/v1/apps/{AID}/appAvailabilityV2')['data']; tas=req('GET',f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities",params={'limit':200,'include':'territory'})
+    for t in tas['data']:
+        if t['relationships']['territory']['data']['id']=='CHN' and t['attributes'].get('available'):
+            req('PATCH','/v1/territoryAvailabilities/'+t['id'],json={'data':{'type':'territoryAvailabilities','id':t['id'],'attributes':{'available':False}}}); print('CHN kaldırıldı')
+        elif t['relationships']['territory']['data']['id']=='CHN': print('CHN zaten kapalı')
+except Exception as e: print('CHN hata',e)
 req('PATCH',f'/v1/appStoreVersions/{VID}/relationships/build',json={'data':{'type':'builds','id':bid}}); print('build attached')
 # 3) satın almalar: inceleme görüntüsü + incelemeye ekle
 blob=open(SHOT,'rb').read()
@@ -45,11 +53,6 @@ for ia in iaps:
             requests.request(op['method'],op['url'],headers=h,data=blob[op['offset']:op['offset']+op['length']]).raise_for_status()
         req('PATCH','/v1/inAppPurchaseAppStoreReviewScreenshots/'+d['id'],json={'data':{'type':'inAppPurchaseAppStoreReviewScreenshots','id':d['id'],'attributes':{'uploaded':True,'sourceFileChecksum':hashlib.md5(blob).hexdigest()}}})
         print('  screenshot uploaded',flush=True)
-time.sleep(20)
-for ia in req('GET',f'/v1/apps/{AID}/inAppPurchasesV2',params={'limit':50})['data']:
-    st=ia['attributes'].get('state'); print('iap state',ia['attributes']['productId'],st,flush=True)
-    if st=='READY_TO_SUBMIT' and not DRY:
-        req('POST','/v1/inAppPurchaseSubmissions',ok=True,json={'data':{'type':'inAppPurchaseSubmissions','relationships':{'inAppPurchaseV2':{'data':{'type':'inAppPurchases','id':ia['id']}}}}}); print('  iap added for review')
 if DRY: sys.exit('DRY: gönderim yapılmadı')
 # 4) inceleme gönderimi
 subs=req('GET','/v1/reviewSubmissions',params={'filter[app]':AID,'filter[platform]':'IOS','filter[state]':'READY_FOR_REVIEW,UNRESOLVED_ISSUES'})['data']
@@ -58,5 +61,11 @@ print('submission',sid)
 items=req('GET',f'/v1/reviewSubmissions/{sid}/items')['data']
 if not any(True for _ in items):
     req('POST','/v1/reviewSubmissionItems',json={'data':{'type':'reviewSubmissionItems','relationships':{'reviewSubmission':{'data':{'type':'reviewSubmissions','id':sid}},'appStoreVersion':{'data':{'type':'appStoreVersions','id':VID}}}}}); print('version added')
+time.sleep(20)
+for ia in req('GET',f'/v1/apps/{AID}/inAppPurchasesV2',params={'limit':50})['data']:
+    st=ia['attributes'].get('state'); print('iap state',ia['attributes']['productId'],st,flush=True)
+    if st=='READY_TO_SUBMIT' and not DRY:
+        req('POST','/v1/inAppPurchaseSubmissions',ok=True,json={'data':{'type':'inAppPurchaseSubmissions','relationships':{'inAppPurchaseV2':{'data':{'type':'inAppPurchases','id':ia['id']}}}}}); print('  iap added for review')
+time.sleep(5)
 r=req('PATCH','/v1/reviewSubmissions/'+sid,json={'data':{'type':'reviewSubmissions','id':sid,'attributes':{'submitted':True}}})
 print('SUBMITTED',r['data']['attributes'].get('state'))
