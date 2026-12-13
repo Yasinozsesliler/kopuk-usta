@@ -1,0 +1,21 @@
+name: TestFlight iç test grubu
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  tf:
+    runs-on: ubuntu-latest
+    env:
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      ASC_KEY_ID: 7HQBFA9CPJ
+      ASC_ISSUER_ID: 92538e79-b529-4f31-b67e-b78ad2429c3d
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyjwt cryptography requests
+      - run: python scripts/asc_testflight.py 2>&1 | tee tf.log
+      - if: always()
+        run: |
+          cp tf.log $RUNNER_TEMP/ 2>/dev/null || echo yok > $RUNNER_TEMP/tf.log
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git checkout --orphan tf-log && git rm -rfq . >/dev/null
+          cp $RUNNER_TEMP/tf.log . && git add -f tf.log && git commit -qm log && git push -f origin tf-log
