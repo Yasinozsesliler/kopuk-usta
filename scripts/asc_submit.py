@@ -13,6 +13,10 @@ def req(m,p,ok=False,**k):
         r.raise_for_status()
     return r.json() if r.text else {}
 AID=req('GET','/v1/apps',params={'filter[bundleId]':BUNDLE})['data'][0]['id']; print('app',AID)
+if os.environ.get('CANCEL')=='1':
+    for sb in req('GET','/v1/reviewSubmissions',params={'filter[app]':AID,'filter[platform]':'IOS','filter[state]':'WAITING_FOR_REVIEW,IN_REVIEW'})['data']:
+        req('PATCH','/v1/reviewSubmissions/'+sb['id'],json={'data':{'type':'reviewSubmissions','id':sb['id'],'attributes':{'canceled':True}}}); print('canceled',sb['id'])
+    sys.exit(0)
 # 1) derleme
 bid=None
 for i in range(80):
