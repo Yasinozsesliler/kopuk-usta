@@ -1,5 +1,8 @@
 name: App Review bilgisi (not + video)
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      script: {required: false, default: 'asc_review_info'}
 permissions:
   contents: write
 jobs:
@@ -12,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install pyjwt cryptography requests
-      - run: python scripts/asc_review_info.py 2>&1 | tee tf.log
+      - run: python scripts/${{ inputs.script || 'asc_review_info' }}.py 2>&1 | tee tf.log
       - if: always()
         run: |
           cp tf.log $RUNNER_TEMP/ 2>/dev/null || echo yok > $RUNNER_TEMP/tf.log
