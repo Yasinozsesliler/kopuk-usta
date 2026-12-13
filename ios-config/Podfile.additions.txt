@@ -1,0 +1,3 @@
+# ios/App/Podfile içinde  target 'App' do ... end  bloğunun içine ekle, sonra:  cd ios/App && pod install
+# Unity Ads'i AdMob mediation ile çalıştırmak için adaptör:
+pod 'GoogleMobileAdsMediationUnity'

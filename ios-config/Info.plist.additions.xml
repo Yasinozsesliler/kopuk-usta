@@ -1,0 +1,30 @@
+<!-- ios/App/App/Info.plist içine, en dıştaki <dict> ... </dict> arasına ekle. -->
+
+<!-- AdMob uygulama kimliği: Köpük Usta: Oto Yıkama (iOS) -->
+<key>GADApplicationIdentifier</key>
+<string>ca-app-pub-6387108639379747~3139149593</string>
+
+<!-- App Tracking Transparency izin metni (Türkçe) -->
+<key>NSUserTrackingUsageDescription</key>
+<string>Bu izin, sana daha alakalı reklamlar göstermemizi ve oyunu ücretsiz tutmamızı sağlar. İzin vermesen de oyun aynen çalışır.</string>
+
+<!-- Şifreleme: sadece standart HTTPS → ihracat belgesi gerekmez -->
+<key>ITSAppUsesNonExemptEncryption</key>
+<false/>
+
+<!-- Sadece dikey -->
+<key>UISupportedInterfaceOrientations</key>
+<array><string>UIInterfaceOrientationPortrait</string></array>
+<key>UIRequiresFullScreen</key>
+<true/>
+<key>UIStatusBarStyle</key>
+<string>UIStatusBarStyleLightContent</string>
+
+<!-- SKAdNetwork: Google + Unity Ads (mediation). Güncel tam liste:
+     https://developers.google.com/admob/ios/quick-start  ve  Unity Ads iOS SKAdNetwork belgeleri — yayından önce güncelle. -->
+<key>SKAdNetworkItems</key>
+<array>
+  <dict><key>SKAdNetworkIdentifier</key><string>cstr6suwn9.skadnetwork</string></dict>  <!-- Google -->
+  <dict><key>SKAdNetworkIdentifier</key><string>4dzt52r2t5.skadnetwork</string></dict>  <!-- Unity -->
+  <dict><key>SKAdNetworkIdentifier</key><string>bvpn9ufa9b.skadnetwork</string></dict>  <!-- Unity -->
+</array>

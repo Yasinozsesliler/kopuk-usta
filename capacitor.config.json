@@ -1,0 +1,25 @@
+{
+  "appId": "com.ozsstudio.kopukusta",
+  "appName": "Köpük Usta",
+  "webDir": "www",
+  "backgroundColor": "#0b1420",
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false,
+    "allowsLinkPreview": false,
+    "preferredContentMode": "mobile"
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#0b1420",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "iconColor": "#E3C785"
+    }
+  }
+}
