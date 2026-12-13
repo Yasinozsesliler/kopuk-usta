@@ -1,0 +1,33 @@
+name: App Store incelemesine gönder
+on:
+  workflow_dispatch:
+    inputs:
+      build: {required: false, default: ''}
+      dry: {required: false, default: '0'}
+  workflow_run:
+    workflows: ["Köpük Usta iOS derle (TestFlight)"]
+    types: [completed]
+permissions:
+  contents: write
+jobs:
+  submit:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    env:
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      ASC_KEY_ID: 6KAFS3KCS9
+      ASC_ISSUER_ID: 92538e79-b529-4f31-b67e-b78ad2429c3d
+      VER: "1.0"
+      BUILD: ${{ inputs.build }}
+      DRY: ${{ inputs.dry }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pyjwt cryptography requests
+      - run: python scripts/asc_submit.py 2>&1 | tee submit.log
+      - name: Günlüğü submit-log dalına yaz
+        if: always()
+        run: |
+          cp submit.log $RUNNER_TEMP/ 2>/dev/null || echo "log yok" > $RUNNER_TEMP/submit.log
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git checkout --orphan submit-log && git rm -rfq . >/dev/null
+          cp $RUNNER_TEMP/submit.log . && git add -f submit.log && git commit -qm "submit log" && git push -f origin submit-log
