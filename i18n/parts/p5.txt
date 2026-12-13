@@ -1,0 +1,255 @@
+1300	Quick Hands
+1301	Streak bonus cap +25%
+1302	Streak bonus grows 1.5x faster, up to +75%
+1304	Sound · Vibration
+1305	Gladly! Morning coffee's on me, and the photo angle too ☕
+1306	Mrs. Sevim
+1307	Season
+1308	Season 1
+1309	Season Master
+1310	Season theme
+1311	You completed the season! 🏆
+1312	The season's legendary project car
+1313	The season's reward. With its ice-white paint and chrome rims it becomes the star of the showcase.
+1314	Select
+1315	Selected
+1316	Cyber
+1317	Delete
+1318	Black-gold
+1319	Black-gold sign, golden light, carbon elegance.
+1320	Let me tell you a secret: in 1961, in this city, there was a single car built by hand in a workshop. The Başkent 61.
+1321	I want to do honest work at your side. And... I know a great spot for a new branch.
+1322	The home stretch, kid. Necdet wants the last installment: ₺6,000.
+1323	Accept the final word
+1324	Only the last installment is left. Let's see if you can last until the end.
+1325	Pay the last installment
+1326	Autumn Rally
+1327	Later
+1328	Next bill
+1329	Next level:
+1330	Social media? We're car washers...
+1331	Cold
+1332	Sport
+1333	Sports Coupé
+1334	Sport hatchback
+1335	Standard
+1336	Standard is boring 😎
+1337	Standard pace, teaching rhythm
+1338	Water (utility)
+1339	Water: per wash step · Electricity: step × bay tier + open bays · Tax: 12% of daily revenue · Rent:
+1340	Removed → install the new one
+1341	I won't promise. But... I'll think about it.
+1342	Contract
+1343	Contract complete: +
+1344	Supercar
+1345	Supercars and VIPs at the door.
+1346	Great, I'm on my way! 🚗
+1347	Surprise! I'm here too. We're collecting nice pieces for our Ankara franchises.
+1348	Version 1.0
+1349	Version 1.0 ·
+1350	ORDER
+1351	Hot
+1352	Limited edition chronograph
+1353	Next:
+1354	An ordinary day
+1355	TAXI
+1356	REPAIR ·
+1357	YOUR OFFER
+1358	ROYALTY
+1359	Sign
+1360	Sign · Wall
+1361	This name will appear on the sign, receipts and the Köpükgram account. Later
+1362	Estimated reach:
+1363	Estimated total
+1364	Following
+1365	Followed 👍
+1366	Followers
+1367	Taxi fleet tender
+1368	Meter running, car spotless 🚕
+1369	Pay half the installment
+1370	My calendar is with me. I'm expecting the first installment, no rush... yet.
+1371	Complete and on time. You're more organized than your father.
+1372	OK
+1373	Alright, kid. The chassis is yours. I was an apprentice when my father welded this chassis. Take care of it.
+1374	Fine, I'll pay in installments.
+1375	Got it, I'll be there in 5 minutes.
+1376	Repair + wash, one stop 🛠️
+1377	Repair Kit
+1378	A familiar face, a familiar shine 🌟
+1379	Familiar faces · tiered orders
+1380	Whose Deed Is It?
+1381	Fan convoy: crowds and tips!
+1382	Fan convoy: crowds and excitement.
+1383	Historic waterfront mansion
+1384	Forgotten at the edge of a field. The engine wakes up with one touch.
+1385	From the field to the showcase 🚜➡️✨
+1386	Designer collection
+1387	Holiday
+1388	Holiday effect is over — back to work!
+1389	Holiday effect: income +
+1390	You're on holiday
+1391	Recommended
+1392	Grinding disc
+1393	Grinding, paint, polish: a new life 🔧
+1394	Grinding, welding, rust
+1395	Grinding/paint/polish 2x
+1396	I watched your grinding. So there are real masters in Istanbul too. Carry on.
+1397	The sound of grinding... If your father heard it, his eyes would fill with tears.
+1398	You can't keep up alone. Hire someone, grow your reputation. Nobody stands up to a busy shop.
+1399	Not a single drop left
+1400	Not a trace, not a stain 💯
+1401	One-time
+1402	Offer
+1403	Phone
+1404	I'm the one who called. This summer there's a "Best Car Wash in Türkiye" contest on the Kordon.
+1405	Phone clock
+1406	Someone's on the phone... Remzi! "Kid, your father's sign is with you," he says.
+1407	Hang up
+1408	Themes change your shop's sign, light, awning, colors and pattern, and unlock special options in Shop Layout. They don't affect gameplay.
+1409	Basic inspection
+1410	Clean
+1411	Clean work, thanks.
+1412	Cleaning power +20%
+1413	Cautious... The wind doesn't wait in the Aegean, kid. But fine.
+1414	Awning
+1415	Delivered
+1416	Deliver
+1417	Last shot before delivery 📸
+1418	Thank you, Mr. Necdet. Bring your car, I'll give you a discount.
+1419	Thank you! Ads are off.
+1420	Thanks! 🙏
+1422	Collect
+1423	Public transport
+1424	Lathe
+1425	Trendsetter
+1427	Round over! See what was under the ones you didn't open.
+1428	Turbo Kit
+1429	Turbo Kit!
+1430	Orange
+1431	Salty sea, sandy rims, summer trips: the busiest month of the season!
+1432	Brick
+1433	SOLD OUT
+1434	The ceremony was flawless. The body parts are on the way. The Başkent 61 is almost done!
+1435	All thresholds done
+1436	All workers +25% speed
+1437	All earnings +
+1438	Delete all districts, cash and showcase?
+1439	All
+1440	Best Car Wash in Türkiye
+1442	MASTER WORK!
+1443	Master
+1444	Master Card
+1445	Master Card Spring season reward. Like spring itself with its pink paint and gold rims.
+1446	Master Card Season 1: ice blue, snow white, cold light.
+1447	Master Card Autumn season reward. The orange beast of muddy rally roads.
+1448	Master Card Summer season reward. The turquoise legend of the coastal road.
+1449	Master Card season theme: lagoon blue, sand yellow.
+1450	Master Card season theme: rust red, amber.
+1451	Master Card season theme: blossom pink, mint green.
+1452	Master Card is valid only this season (
+1453	Master Pack
+1454	Master Remzi
+1455	Masters' Estate
+1456	Master,
+1457	Master's keychain
+1458	Great job, master 👏
+1459	You can tell it's a master's work 💯
+1460	Master's work: try again
+1461	Master, you're an artist at this!
+1462	Masters' estate day
+1463	Masters' estate: lots of tuning and special requests, high reward per tier.
+1464	Master's overalls
+1465	Master path:
+1466	Master 🎫
+1467	Master, is the shop really in such bad shape?
+1468	Master, my headlight's broken and the car's covered in mud. Can you finish before my night shift?
+1469	Mastery
+1470	Mastery P.
+1471	Mastery Point
+1472	Mastery points
+1473	Let me show my skill and earn the chassis.
+1474	Apply
+1475	Specialty paths
+1476	You've been away a while; the first rewarded key of a new day is waiting for you.
+1477	VIP Rush
+1478	Our VIP guest is ready to roll 👑
+1479	Satisfy a VIP customer
+1480	VIP reward +15%
+1481	VIPs trust you: VIP reward +12%.
+1482	You have an overdue bill: electricity restricted (bay power ×0.6) and customer flow −25%. Paying fixes it.
+1483	Ferry pier and loyal locals: gentle pace, streak bonus is protected.
+1484	The ferry docked
+1485	Shift change
+1486	Shift report ·
+1487	Wow! The whole neighborhood will talk about this 😮
+1488	Cancel
+1489	And the "Best Car Wash in Türkiye" award goes to... {brand}!
+1490	Tax (VAT/withholding)
+1491	Unscrew the screws in number order (1→4).
+1492	The video got 300k views in 1 hour! Everyone in the comments is asking for your shop's address 🔥
+1493	I'll show your shop in the video too. But... promotion is normally paid 😇
+1494	Showcase
+1495	Showcase Bonus
+1496	Showcase bonus x1.5 here
+1497	The showcase is full and its cars are worth more. Open a new spot and you can add it next time.
+1498	Showcase full: this car replaces the weakest one.
+1499	In the showcase
+1500	Display 2 cars in the showcase
+1501	Display 3 cars in the showcase
+1502	Every car in the showcase permanently boosts all your earnings: Classic
+1503	Put in Showcase
+1504	Put a car in the showcase
+1505	Accent color
+1506	SHOWCASE
+1507	SHOWCASE ·
+1508	PUT IN SHOWCASE
+1509	NEW CITY
+1510	RESTORATION DONE
+1511	Side
+1512	Coming soon
+1513	Waterfront mansion
+1514	Wrong screw! Mind the order.
+1515	Don't, kid! Is that what Remzi taught you? ...Fine, but it'll make things harder for you.
+1516	Leaves, mud and rally dust: welcome to autumn's kingdom of mud!
+1517	We couldn't win even at half price? What's this shop's secret?
+1518	Unfinished jobs completed:
+1519	Unfinished jobs were completed:
+1520	Peninsula
+1521	Tomorrow will be better.
+1522	I'm putting it up for sale tomorrow,
+1523	Again tomorrow
+1524	Racing spoiler
+1525	Racing stripe
+1526	Contest jury chair
+1527	On behalf of the contest committee: the finalists are set. You're in the final.
+1528	News from the contest committee: among your rivals is the "Mavi Köpük" chain. Its owner Barış... isn't to be trusted.
+1529	Summer Legend
+1530	Summer residents and supercars: luxury, convertibles, salty sand. The highest reward.
+1531	Oil-stained and proud.
+1532	The best thing after the rain
+1533	Rain or shine, we wash ☔
+1534	Rain: lots of muddy customers, dirt 10% more stubborn
+1535	Who gets a wash in the rain 😂
+1536	Rainy
+1537	Life levels:
+1538	Spare part
+1540	New step: earnings +50%
+1541	New chapter
+1542	Grow your reputation and expand to new cities for new chapters.
+1543	New shop
+1544	The new shop looks amazing! Two more masters from ParlakPro want to join 😄
+1545	I saw your new employee. Can you pay both a salary and the installment? I'm curious.
+1546	The new headlight is in place. Now screw them back in reverse order (4→1).
+1547	New post
+1548	Start a new day
+1549	New post
+1550	The managers of the new plaza are polishing their cars.
+1551	New follower
+1552	Open a new spot
+1553	New {mod} fitted, the street's new favorite 🏁
+1554	Restoration Workshop
+1555	You choose when the restoration is done:
+1556	There'll be no room left 😄
+1557	Any room this weekend?
+1558	A legendary domestic coupé. Without the original chrome rims, buyers turn up their noses.
+1559	Nephew, the body's dented and the chassis cracked. Make that weld solid.

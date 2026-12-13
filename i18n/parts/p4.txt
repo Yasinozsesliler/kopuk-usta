@@ -1,0 +1,244 @@
+1040	The engine purrs like a cat. Thanks!
+1041	The engine started!
+1042	The engine is in an old institution's scrap auction. Whoever haggles best wins.
+1043	We started the engine for the first time. Everyone in OSTİM stopped to listen. I've got goosebumps!
+1044	Accounting
+1045	What a great day!
+1046	PERFECT TUNE! +
+1047	Regular
+1048	Regular's gift
+1049	Complete regular streaks
+1050	Regulars
+1051	I'm donating it to the museum. This car belongs to Ankara.
+1052	Customer
+1053	15% fewer customers, patience +15%
+1054	Customer flow
+1055	Customer flow ×
+1056	Happy customer, happy us ⭐
+1057	Customer rating
+1058	Customer patience +15%
+1059	Customer patience +8%.
+1060	5 stars from the customer ⭐⭐⭐⭐⭐
+1061	Customers wait +20 s
+1062	Customers are impatient
+1063	Keep customers waiting
+1064	Our customer is happy, we're happy 🙌
+1065	RARE
+1066	Rare
+1067	Cash
+1068	Mint
+1069	What will you say?
+1070	Mr. Necdet
+1071	Mr. Necdet's Visit
+1072	Mr. Necdet, get your car washed first, then we'll talk.
+1076	How does the neon night look? 💜
+1077	Neon pink
+1078	Under the neon lights 🌃
+1079	The neons 🔥
+1080	Mrs. Nermin
+1083	Isn't that them?! 😱
+1084	I'll keep that promise, master. I'll finish a project car from start to end and pay off the debt.
+1085	Then grow the numbers so much he'll be embarrassed to make an offer!
+1086	Then let's not leave it half done, master.
+1087	How did that mud come off 😮
+1088	ORTAKÖY BOSPHORUS AUTO STYLIST
+1090	OSTİM SCRAP & RESTORATION
+1091	OSTİM Industrial
+1092	OSTİM's Blacksmith
+1093	OSTİM's lathe master
+1094	The event is on — don't miss the chance!
+1095	Corrugated sheet
+1096	OK. ₺750 now... I'll add the rest to the second installment. With interest.
+1097	Repair
+1098	Repair+tuning earnings +20%
+1099	Repair/tuning speed +25%
+1100	Repair/tuning earnings +25%
+1101	From an army auction. With a rebuilt engine block it'll climb mountains.
+1102	Organized industry: trucks, panel vans, heavy damage. The scrap area starts open.
+1103	Original Headlight Set
+1104	Original Chrome Rims
+1105	Medium
+1106	Let's be partners. But my rules: quality first.
+1108	Partner or rival... whichever you are, I'll leave this for you. Just this once.
+1109	Your partner Kaan supports you: earn ₺22,000
+1110	Auto Care
+1111	Auto Stylist
+1112	Auto Spa
+1113	Auto Repair
+1114	Car Wash
+1115	Car Wash &amp; Scrap Restoration
+1116	Car Wash and Scrap Restoration — Istanbul, Est. 2026
+1117	Car paint
+1118	Auto Supply
+1119	Auto supply is on.
+1120	Auto-pay
+1121	A lathe master of thirty years. If he doesn't like the work he tells you; if he does, he tells the whole industrial estate.
+1122	Back to game
+1124	FLAT TIRE
+1125	SHARE
+1126	POPULAR
+1127	PROJECT COMPLETE
+1128	Packs
+1129	Packs · Cosmetics · Cash
+1130	The money is your right, kid. But wherever the car ends up, its roots are ours.
+1131	I paid for it but… it's not right.
+1132	ParlakPro Is Coming
+1133	ParlakPro boss
+1134	A customer leaving ParlakPro was grumbling "the rims are still muddy" 😏
+1135	ParlakPro's former master
+1136	There was a queue at ParlakPro but nobody left happy. Yours is full and happy!
+1137	Look at that shine 🤩
+1138	Polishing
+1139	A photo of a shining car is as tempting as coffee foam. Try it!
+1140	Put your finger on the left end and drag right along the crack.
+1141	Part Hunter
+1142	Part replacement and repair
+1143	Parts stall
+1144	Rust
+1145	Rust red
+1146	Rust stain (grinding)
+1147	Passport
+1148	Stainless Bumper
+1149	Rusty body, shining car. Your father's dream came true, kid.
+1150	Rusty fender
+1151	Saved from rust and reborn 🔧
+1152	Flat tire
+1153	Boss Pack
+1154	Boss's car delivered 👑
+1155	Boss's car 👑
+1156	Shared ✓
+1157	I saw your post! Even the café customers asked "where is this shop" ☕
+1158	Families back from the market: patient and loyal.
+1159	Haggling
+1160	Haggling's over: to a private buyer
+1161	By haggling
+1162	Buy 2 bodies by haggling
+1163	Back to haggling
+1164	There's a ceremony on Monday. All the official cars must shine flawlessly. No waiting in line.
+1165	Fine... but if the neighborhood doesn't know you, work won't come. Think about it.
+1166	Fine, I'll pay. But let this be the last raise.
+1167	Pink
+1168	Pink neon sign, cyber light, midnight blue.
+1169	Staff
+1170	Petrol
+1171	Track Legend
+1172	Market value
+1173	Whose plate is that 👀
+1174	I'll have your name engraved on the plaque. "Heir of the Capital."
+1176	Plaza opening
+1177	Speak the same language as the plaza customer.
+1178	After the plaza
+1179	Now it fits right in front of a plaza 🏢
+1180	Between the plazas: a flood of taxis and SUVs, lots of hasty VIPs, short patience.
+1181	Pollen, rain, mud: spring is here, everyone wants their car to shine!
+1182	Tap the pump. Hold the needle in the green zone for 1.5 s — don't overinflate!
+1185	Premium Care
+1186	Premium Detail
+1187	Premium Mod Pack
+1188	Switch to premium pricing
+1189	Premium Shampoo
+1190	Prestige
+1191	Project car value +20%
+1192	My Projects
+1193	Added to My Projects
+1194	Full score, full heart 🙏
+1195	Rating: every
+1197	Spotless 🔥
+1198	Spotless, exactly how I wanted it.
+1199	PLAY AD-FREE
+1200	The late master told me "if my son comes, don't leave him alone." So here I am.
+1201	Rally Legend
+1202	Rally Legend: Orange Sedan
+1203	Back from the rally
+1204	Any appointments tomorrow?
+1205	You showed the report to the seller: the floor price dropped 10%.
+1206	Rapper K-Lal
+1207	Call from contacts
+1208	Ad Billboard
+1209	Ad-free + instant rewards
+1210	Ad-free is never sold alone; it only comes inside packs.
+1211	With ad-free, rewarded bonuses come instantly, no ads.
+1213	Remzi's old friend
+1214	Restoration & Rare Hunter
+1215	Restorer
+1217	Retro 80s
+1218	Retro yellow
+1219	Rebuilt Engine Block
+1220	Rose gold
+1221	Badges
+1222	Wind
+1223	Windbreaker
+1224	Quay
+1225	LOYALTY +
+1226	SELLER'S FINAL WORD
+1227	FREE PLAY
+1228	SUV / Off-road
+1229	Watch & accessories
+1230	Clock Tower
+1231	Clock Tower & Kemeraltı
+1232	You check your phone to see the time.
+1233	Morning
+1234	He pulls nets at 5 am and goes to the market at noon. His panel van is buried in salt and mud.
+1235	Mud in the morning, mirror at night 🪞
+1236	Sabotage
+1237	I heard about the sabotage! My followers are flocking to support your shop 💪
+1238	Patience 20% shorter
+1239	Patient Queue
+1240	Sheet metal
+1241	Simple and beautiful. Remzi would say the same.
+1242	Only 300 were made. Restored to original with the turbo kit, it'll break records at auction.
+1243	Elite only
+1244	What turns up in the yard?
+1245	Leave the yard
+1246	Seaside
+1247	Seaside & Bazaar
+1248	You own it ✓
+1249	Fake Reviews
+1250	The fake reviews got buried under the real ones. You're on the rise on Köpükgram!
+1251	Calm Streak
+1252	A quiet day.
+1253	Quiet neighborhood: gentle pace, loyal customers, streak bonus is protected.
+1255	It waited 40 years under the hay. The original paint is still underneath.
+1256	To you "
+1257	Industry
+1258	Industry Reference
+1259	Industrial vehicles flooded in, plenty of heavy work.
+1260	Industrial tradesman
+1261	Industrial accident
+1262	They asked about you at the industrial estate, I'm sending them all your way.
+1263	Heart of the industrial zone: the scrap workshop starts open, lots of rare bodies and mud.
+1264	Yellow Taxi
+1265	The yellow tiger is shining 🚕
+1266	Sell
+1267	Sell / showcase
+1268	The seller got offended
+1269	The seller got offended and hung up. New listings come tomorrow.
+1270	Read the seller
+1271	Is it for sale?? 👀
+1272	Buy
+1273	Buy ·
+1274	Purchases can be restored from the store.
+1275	Restore purchases
+1276	Your purchases
+1277	Your purchases are already loaded
+1278	Purchased
+1279	Purchased, thank you!
+1280	Should we just sell and be done, master?
+1281	Sale value ≈
+1282	Solid engine block
+1283	Heeey! I'm Defne, 2 million followers 💅 I want my supercar flawless before tomorrow's video.
+1284	Hi master,
+1286	District Boss
+1287	No district event
+1288	District market
+1289	Choose a district
+1290	Known in the district
+1291	Star of the district
+1292	You
+1293	Are you Remzi's apprentice? Ha ha! I'm Captain Ege. Remzi and I did our military service together.
+1294	Workers worked while you were away
+1295	You ·
+1296	Your shop... But you'll need to wash a lot of cars, keep that in mind.
+1297	Free play
+1298	Your free play is not affected
+1299	Streak

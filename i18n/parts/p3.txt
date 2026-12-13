@@ -1,0 +1,235 @@
+780	Speed & Streak Master
+781	Linden
+783	Influencer Duru
+784	Influencer, 2M followers
+785	Grille
+786	Light
+787	Rim set
+788	What's the rim size?
+789	The rims are legendary. Posted a story and tagged you!
+790	The rims don't look fully done
+791	The jury's notes are coming in. You're at the top for now.
+792	I'm filing an official complaint with the jury.
+793	KADIKÖY MODA AUTO SPA
+794	PERMANENT EARNINGS
+795	BODY DENT
+796	KARAKÖY CAR WASH
+797	KARŞIYAKA PIER WASH
+798	YOU WOOON! 🎉🎉🎉
+799	EARNINGS
+800	KEMERALTI AUTO SPA
+801	BROKEN HEADLIGHT
+802	KIZILAY CAR WASH
+803	CLASSIC
+804	KORDON AUTO STYLIST
+805	FLAWLESS! +
+806	KUZGUNCUK NEIGHBORHOOD WASH
+809	Kaan sat at the café yesterday watching your shop. He couldn't even finish his coffee 😄
+810	Earn ₺45,000 to beat Kaan
+811	Kaan's Partner
+812	Kaan, this engine is going to a museum. Leave it to me.
+813	I admit it: I lost. ParlakPro is closing in this neighborhood.
+814	Accept ·
+818	I'm telling everyone at the café to share their photos!
+819	Crowded and patient customers, low fees. Reputation grows easily.
+820	Continue from where you left off
+821	Quality shows itself
+822	Quality service
+823	Permanent earnings x1.5
+824	Campaign: All washes 50% off! Your customers are welcome too.
+825	Campus
+826	Pickup Truck
+827	Spoiler + flame wrap. It'll be a hit at this weekend's meetup!
+828	We can't prove it. But we can make real customers' voices louder!
+829	Cappadocia balloon tour
+830	You're closed, I'll stop by tomorrow.
+831	Close
+832	The body is perfectly straight!
+833	Body dent
+834	Do you do bodywork too?
+835	We know where the body parts are: a collector in Çankaya. But he wants a job in return.
+836	Doorman, pool, valet. Offline earnings +45%.
+839	From that small shop in Karaköy to here... Your story isn't over, kid. It's just beginning.
+840	Awaiting decision
+841	Carbon
+842	Card Points
+843	Card Points also: vehicle delivery +
+844	Card missions
+845	Aylin from the Café Across
+846	The Sign on the Opposite Corner
+847	Owner of the café across the street
+849	Cashier Assistant
+850	A crate full
+851	Clean body, clean heart 🛻
+853	Run a weld seam
+854	Your weld seam is neat. Well done.
+855	Credits
+856	The Lost Classic
+857	You'll get:
+858	Earnings
+859	Earnings x2
+860	How much horsepower did it make? 📈
+861	How many hours did this take?
+862	Missed
+863	Gone — no problem 👍
+864	Amber
+866	Kemeraltı crowd
+867	Your own car
+868	Back to your own shop
+869	Back to your own shop · separate save
+870	Your own door, your own key. Offline earnings +10%.
+871	The Shutter Opens
+872	Locked
+873	Rent
+874	1+1 for rent
+875	Classic
+876	A Classic / Rare vehicle is waiting
+877	Classic Sedan
+878	Classic car fair
+879	Classic car collector
+880	Classic/Rare scrap chance ×1.4
+881	Classics are something else 🏷️
+882	Classics never die, they just get washed 🏷️
+883	The face of the classics. Project value +8%.
+884	Collection
+885	The Collector saw your car's photo and said "this shop knows its stuff."
+886	Collectors salute you.
+887	I'm selling to the collector. The business needs to grow.
+888	Collector's Approval
+889	A collector's piece 💎
+890	It became the finest in my collection. I have a gift for you.
+893	Kordon Festival
+894	A friendly workshop along the Kordon: standard pace, Aegean breeze. Welcome to İzmir.
+895	Kordon sunset
+897	Morning on the Kordon
+898	A festival on the Kordon, an influencer in Çeşme, a rival chain on stage and the "Best Car Wash in Türkiye" contest.
+899	Everyone on the Kordon is talking about the new shop. Take a photo at sunset too, the Aegean loves it!
+900	Promote the Kordon with 3 posts
+901	Cosmetic
+902	Cosmetic theme
+903	Chrome
+904	Chrome Garage
+905	Chrome sign, steel awning, carbon pattern.
+906	Chrome/gold rims, spoiler, flames, colored neon
+907	Tower
+908	Use
+909	In use
+910	Sand
+911	Flawless tip x1.6, par time +20%
+912	Flawless job
+913	Flawless work is the best answer. And raise your reputation so nobody believes his lies.
+914	Flawless craftsmanship 💯
+915	Flawless craftsmanship, in one go 💯
+916	Queue +1 vehicle
+917	The master who melts the queue and never breaks a streak.
+918	Jumps the queue, pays generously
+920	Bridge
+921	Coast with a bridge view: frequent Rush Hours, generous tips.
+923	Foam step
+924	Foam therapy done 🫧
+925	Foam shampoo
+926	Foam, water, patience… and the result 🔥
+928	Köpükgram quality +0.25.
+929	Köpükgram quality +0.3
+930	Look at Köpükgram! Tons of 1-star reviews about your shop. All from accounts opened yesterday!
+931	On Köpükgram
+932	Make 2 posts on Köpükgram
+933	Share on Köpükgram
+934	Saw you on Köpükgram 🔥
+935	Looks handsome on Köpükgram. Tips +6%.
+936	Gulf
+937	Not bad, just tired. Few customers, lots of debt. But we have foam and water; the rest is handwork.
+938	Mansion
+939	Small but smart 🚗
+940	A small stand is enough. Let our work do the talking.
+941	Frost
+942	Red
+943	Broken headlight/taillight
+944	Watch a short ad
+945	Watch a short ad and we'll finish it
+946	Nimble Tune
+947	Spark! Reversed polarity.
+948	Outfit
+949	Coast
+950	Coastal Panel Van
+951	Required for the Coastal Panel Van project.
+952	Coastal fisherman
+953	Maiden's Tower
+954	An angry customer only halves your streak
+957	Welcome to Kızılay. I'm Hikmet, a retired museum director. Your fame in Istanbul has reached us here.
+958	Winter Care
+959	Winter Legend
+960	Winter Legend: Ice Coupé
+961	Navy
+962	Navy suit
+963	Work talks, not words. Satisfy the customer, the rest will follow.
+964	I'll get to the point. I want to buy your shops. Name your price.
+965	Lagoon
+966	Inflate the tire
+967	Clear the stain: reputation Lv.8
+968	Harbor
+969	Friend of the Harbor
+970	A small, friendly car wash by the harbor. Ideal for learning.
+971	Everyone at the harbor asked: "Which master?" I gave them your name.
+972	Limousine
+973	Southwester day
+974	The southwester brought mud, rain won't be lacking.
+975	Luxury
+976	Luxury SUV
+977	Luxury Sedan
+978	Luxury Showroom
+979	Luxury Showroom theme
+980	Luxury car
+981	Luxury sedan
+982	START
+983	Neighborhood
+984	Neighborhood Master
+985	Word got around the neighborhood
+986	The whole neighborhood is cheering for you! Don't give in to Necdet!
+987	The neighborhood knows you
+988	Neighborhoods change.
+989	The neighbors came together, patient and happy.
+990	Our neighborhood master is opening up to all of Türkiye! 🎉
+991	The Neighborhood's Master
+992	The neighborhood's usual flow.
+993	Official
+994	Official Car
+995	Official cars lined up, tips aplenty.
+996	Official cars go first, the ceremony matters.
+997	Reasonable. Business is business. Whatever you decide at the fair, your share is safe.
+998	Maldives overwater villa
+999	Supplies were missing: rating −1, no tip. Order from Storage.
+1000	Supply capacity +50%
+1002	Marina festival
+1003	Brand Face
+1004	Seagull
+1005	Blue
+1006	Owner of Mavi Köpük
+1007	Blue check ✓
+1008	Match day
+1009	After the match
+1010	Store
+1011	Wow, even the smell of the sea is gone!
+1013	Parliament
+1014	Menu
+1015	Back to menu
+1016	Hello, Master. I brought a body, I want it restored true to the original.
+1017	Hello, neighbor! Kaan Parlak. Competition is healthy, right?
+1018	Hello, neighbor! The café across is mine. I missed your father washing my car.
+1019	Hello... I'm Deniz. I was head master at ParlakPro. I quit yesterday.
+1020	Center
+1023	Messages
+1024	Messages · Scrap Market · Real Estate · Gallery · Holiday
+1026	Midibus
+1027	Minibus / Panel Van
+1029	Moda shore and bazaar: minibuses, SUVs, scrap; lots of Special Requests and VIPs.
+1030	Flat in Moda
+1031	Tuning
+1032	Tuning Mastery
+1033	Tuning day 🏁 {mod} looks great
+1034	Tuning fans are lining up.
+1035	Tuning enthusiast
+1036	Purple
+1037	Purple sign, sunset light, zigzag pattern.
+1038	The engine is in a state auction. There'll be cunning buyers, be careful.
+1039	The engine is ours! Under the same roof as its chassis for the first time since 1961.

@@ -1,0 +1,242 @@
+260	Open
+261	Open Districts
+262	A flood of badly damaged cars: plenty of repair work.
+263	BORNOVA SCRAP & RESTORATION
+264	BOSPHORUS
+265	BUCA MASTER DETAIL
+266	Inherited
+267	Why did Dad never mention his debt?
+268	My Father's Shop
+269	My Father's Shop · separate save
+270	My Father's Wreck
+271	My dad had this exact model 🥲
+272	My father's shop isn't for sale, Mr. Kaan.
+273	Revive the debt-ridden shop you inherited from your father: Master Remzi, Mr. Necdet, Aylin and ParlakPro are waiting.
+274	A small debt-ridden car wash inherited from your father. Either you get it back on its feet, or Mr. Necdet takes it.
+275	Your father's old apprentice
+276	His Father's Child
+277	Trunk lip
+278	Spring Legend
+279	Spring Legend: Pink Cabrio
+280	Spring Cleaning
+282	Garden
+284	Tip
+285	Tips & Rush Hour
+286	Tips +
+287	Tips +15%
+288	Balance
+289	Balance didn't cover some bills
+290	Not enough balance
+292	Well kept, no surprises.
+293	Look, there's a queue now! My café customers leave their cars with you and drink coffee.
+294	Pile of copper cable
+295	Sea view from the balcony. Offline earnings +25%.
+296	Forgotten at a fishing harbor. With a stainless bumper it becomes a collector's piece.
+297	Bank vault
+299	I'll do the same to Barış!
+300	I'll talk to Barış face to face.
+301	Pressure
+302	Pressure OK!
+303	Reward +12% per bay tier (T3 = +24%)
+304	The holiday's coming, let's put a stripe on the minibus. The grandkids will love it.
+305	Love it! I'm tagging you as "the best master of the Aegean" in my video ✨
+306	Connected — press START!
+307	Capital
+308	Revive the Başkent 61 (finish a project)
+309	Welcome to the Capital
+310	Heir of the Capital
+311	Heart of the capital: civil servants' cars, taxis and patient customers. Your first step in Ankara.
+312	Starter Pack
+313	A start. Water drips from the ceiling but it's 10 seconds from the shop.
+314	My condolences. Your father was a good man... but he owed me 12 thousand lira.
+315	Free
+316	Free express
+317	Free express shipping
+318	Free round
+319	Waiting Area
+320	Better than I expected. I'll bring another one.
+321	See you soon 🙌
+322	I'm staying out of this. Do as you see fit.
+323	Then I'll charge an advertising fee: washing your car costs ₺2,000.
+324	It's in my ledger. Second installment ₺4,000. The neighborhood is talking too, I suggest you protect your reputation.
+325	My stand is 3 times bigger. Don't take it personally if your customers drift to me.
+326	Same for mine 🏁
+327	Bringing mine too 🙌
+329	Concrete
+330	White
+331	Horsepower counted, tune is perfect 📈
+332	Five-star job, five-star smile ⭐
+335	Knowledge is power. But don't crush the man, kid.
+336	Unknown state:
+337	Unknown
+338	Finish a car and its photo shows up here 📸
+339	Get an inspection on a listing
+340	I found a lead: the Başkent 61's chassis is at Master Ferit's workshop in OSTİM.
+341	Hire a worker
+342	A collector made a very high offer. The museum wants it too. Your call.
+343	Would you like to give a speech?
+344	A broken bucket
+345	It waited 20 years behind a village coffeehouse. The engine is solid, the rest needs work.
+346	Host a regular
+347	Finish a project car
+348	See you at the next installment. Interest is running, don't forget.
+349	A taxi company trusted you with its fleet.
+350	A tip: post on Köpükgram. This neighborhood checks the phone first, then comes to the shop.
+351	Another {araba} reborn
+352	Looks a bit rushed 🤔
+353	Looks a bit rushed.
+354	A bit sloppy
+355	Finished project:
+356	Finish ★
+357	We wash in 4 minutes, at half the price. You do... handwork, nostalgia, whatever.
+358	Should we cut prices too, master?
+359	Let's write fake reviews about them too!
+360	Open a branch in our neighborhood too 🙏
+361	Bodrum yacht holiday
+363	The debt is paid. Don't come through this door again.
+364	The debt is closed. The note is yours. ...Your father would be proud.
+366	Very clean paintwork
+367	Bosphorus
+368	Bosphorus Gentleman
+369	Bosphorus-view residence
+370	Like a family heirloom on the Bosphorus shore. Offline earnings +80%.
+371	Empty spot
+372	Tap to lift the tarp ·
+374	This is ParlakPro's doing...
+375	This guy is up to something. Keep your eyes open.
+376	This guy never gives up. But neither do we.
+377	I need to meet this car's owner 😎
+378	This car was already posted
+379	Who should we put on this bay?
+380	This coupé doesn't park, it poses 🏎️
+381	This period (live counter)
+382	This job belongs in a textbook 📚
+383	A body like this rarely comes again 🏷️
+384	This one belongs in a museum 💎
+385	This neighborhood doesn't like your kind. Stay away.
+386	You need sunglasses for this shine 😎
+387	This time a service + one rim. Tradesmen like style too.
+388	This time it's a truly rare part. It's in your hands.
+389	This time it's for fun: let's put underglow on it so the passengers see me at night!
+390	This district's micro event happens every few minutes.
+391	This district's stall is empty.
+392	This season's Master reward path (30 levels)
+393	This sign is yours now, kid. I hung your father's sign, look!
+394	This request is no longer valid
+395	This {araba}'s owner is lucky
+396	This {renk} looks great on it
+397	Where did all this mud come from?! 🟤➡️✨
+398	Brave of you to come with this much mud 😅
+399	This award goes to my father and Master Remzi.
+400	This award goes to everyone who works with me. To my team!
+402	Today
+403	Fully booked today, sorry 🙏
+404	Look who stopped by the shop today 🌟
+405	Not today
+406	It's raining today: plenty of muddy customers.
+407	I waited too long today, master, I'll come back another time…
+408	Today's free round is ready. There might be a barn find under the tarps!
+409	Today's bills
+410	Today's listings are gone. New ones come tomorrow.
+411	Today's round is ready
+412	You did today's round
+413	Today's star ✨
+414	What you found:
+415	Found
+416	If I find it, I want a cut of the sale, sir.
+417	Cloudy
+418	Everyone gathered around it at the meetup!
+419	Boulevard
+420	Boulevard crowd
+421	Valid here too
+422	You are here
+424	Boutique
+425	Ice blue
+426	CHAPTER COMPLETE
+427	Chapters
+428	Leave it like this
+429	Chains are coming from every city. A neighborhood master like you has to win!
+430	Large Panel Van
+431	₺40,000 revenue with the big stand
+432	I'm renting a big stand! (₺5,000)
+433	NOTIFICATIONS
+434	Glass panel
+435	Cyan
+437	Gentlemanly. I like it. But I won't go easy.
+438	No answer, I'm going somewhere else…
+439	Unanswered
+440	Polish
+441	Polishing Machine
+442	Polishing compound
+443	Waxing and polishing
+444	Coming on Friday, master
+445	Friday rush
+446	SEA
+447	DETAILED REPORT
+448	CONTINUE
+449	Let's book you via DM 📩
+451	Fewer but wealthier customers. Mediocre work costs reputation.
+452	More frequent customers +20%
+453	Punctual master: customer patience +4%.
+454	Checkers
+455	Strike when the shrinking ring sits on the inner brass circle! (4 hits)
+456	It's been up mountains and hills, now it's showroom-ready 🚙
+458	Make 2 posts with Defne's video
+459	So you're the famous Istanbul master. I'm Barış, Mavi Köpük. Our stands are side by side at the festival.
+460	Iron
+461	Blacksmith
+462	Balanced
+464	Even Deniz? ...Alright. Time to sit at the table.
+465	Storage
+466	Storage Shelves
+467	Storage full
+468	Storage completely full
+469	Leather jacket
+471	Pattern
+473	Detail
+474	Detail & Paint Specialist
+475	Detail Studio
+476	It's all in the details ✨ #{marka}
+477	Detailed inspection · listing refresh · extra scrap round · instant shipping · call VIP/celebrity · special part
+478	Detailed report
+479	The giant chain ParlakPro is opening across the street: slashing prices, buying fake reviews. Protect your neighborhood!
+480	Transfer share + capital
+481	Handed over
+482	Hand over
+483	From the cities you handed over
+484	The weld is rock solid!
+485	Rest, come back, earn more
+486	You rested and came back: 3 min income +15%.
+487	Replay the dialogue
+488	TV actor Kerem
+489	Other packs
+490	Other options
+491	Gear
+492	Refill
+493	Even a minibus deserves care 🚐
+494	Wall
+495	Dyno tune
+496	Post a dyno video 🔥
+497	Wide dyno green zone
+498	Perfect tune on the dyno 📈
+499	SHOP
+500	OPEN THE SHOP
+501	Shop
+502	The shop is open 07:00-23:00. Last customer at 22:30, closing and end-of-day report at 23:00.
+503	Shop Layout
+504	Shop Management
+505	Shop name
+506	The shop has come alive. Congratulations. Good news for me too: I've updated the interest rate.
+507	Can't call while the shop is closed
+508	Shop rating
+509	Shall we check on the shop?
+510	Open the shop
+511	The master who turned a shop into a brand.
+512	Fix up the shop: buy 2 upgrades
+513	Your shop
+514	The shop's shutter hasn't opened today. Shall we go have a look?
+515	The shop's social media account
+516	Park in front of the shop and the queue forms by itself.
+517	The room above the shop
+518	Name your shop
+519	Your account opens once you name your shop

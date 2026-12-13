@@ -44,3 +44,22 @@ Oyun internetsiz oynanır, hesap gerekmez. Satın alımlar: Telefon > Mağaza (a
 4. Hikâye diyaloğu (seçimli) — "Seçimlerin hikâyeyi değiştirir"
 5. Hurda pazarı pazarlık — "Ekspertiz yap, pazarlık et"
 6. Telefon / Köpükgram — "Hayatını yaşa"
+
+## English (en-US) — 1.1 ile eklenecek
+- **Name (30):** Köpük Usta: Car Wash Simulator  (30)
+- **Subtitle (30):** Restore Wrecks & Run a Garage  (29)
+- **Keywords (100):** car,wash,repair,tycoon,detailing,restoration,paint,polish,istanbul,garage,tuning,asmr,idle,shop
+- **Promotional text:** Winter Care season is here! Get the Master Card for a new theme and the Winter Legend project car.
+
+**Description**
+Welcome to Köpük Usta! Turn the tiny car wash you inherited from your father into the best in Türkiye!
+
+• Mud, foam and shine — wipe the dirt with your finger, foam, rinse and polish. Realistic, relaxing washing.
+• Bring wrecks back to life — grind the rust, fix dents, paint and tune. Show your skill in mini-games.
+• Scrap market and yard — get inspections, haggle, hunt for barn finds under the tarps.
+• From Istanbul to all of Türkiye — grow district by district from Karaköy to Kadıköy, then franchise to Ankara and İzmir.
+• Story mode — Master Remzi, Mr. Necdet and ParlakPro: your choices change the story.
+• Live your life — share on Köpükgram, host your regulars, build a life with your earnings.
+• Master Card — new missions, themes and legendary cars every season.
+
+Plays offline. The game is free and includes ads and optional in-app purchases.

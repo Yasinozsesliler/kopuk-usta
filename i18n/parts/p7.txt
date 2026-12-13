@@ -1,0 +1,195 @@
+1800	may come out
+1801	reward ready
+1802	reward collected
+1803	collect reward
+1804	e.g. Master Yasin Auto Spa
+1805	İKİTELLİ SCRAP & RESTORATION
+1806	LISTING ·
+1807	RELATIONSHIPS · your choices are remembered
+1808	ISTANBUL
+1809	YOUR ASK
+1810	ASKING PRICE
+1811	REPUTATION · LV.
+1812	Tender
+1813	Tender budget: earn ₺30,000
+1814	See you at the tender table. Be ready.
+1815	Get to know the market before the tender: check listings, haggle, tour the scrap yards.
+1816	Second Installment
+1817	Open a shop in a second district
+1818	Pay the second installment
+1819	Pay the second installment (Necdet's car shines)
+1820	Pay the second installment (lawyer discount)
+1821	Pay the second installment (including the deferred part)
+1823	İkitelli Scrap Yard
+1824	Listing · Inspection · Haggling
+1825	Listings
+1826	Interesting. Your customers are loyal. But loyalty isn't cheap... and we are.
+1827	First 50 followers
+1828	Your first shop:
+1829	Halve the first installment, I'll pay the rest later.
+1830	Pay the first installment
+1831	Pay the first installment (with the stubbornness penalty)
+1832	Did you get an autograph? ✍️
+1833	Inspect & haggle
+1834	No discount, but I'll wash your car for free.
+1835	Wash 40 cars at a discount
+1836	Cancel
+1837	Pier
+1838	Pier & Bazaar
+1839	A wave of customers from the pier!
+1841	Istanbul Legend
+1842	Istanbul phenomenon
+1843	Best in Istanbul
+1844	Stats
+1845	Buy at asking price
+1846	Italian supercar
+1847	Reputation Lv.
+1848	Reach Reputation Lv.2
+1849	Reach Reputation Lv.3
+1850	Reach Reputation Lv.4
+1851	Reach Reputation Lv.5
+1852	Reputation Lv.6
+1853	Reputation Lv.7
+1855	İzmir loves you. But the real test comes from Çeşme. Check your phone!
+1856	An Insider
+1857	JOB READY FOR DELIVERY
+1858	Business
+1859	Here's Remzi's apprentice! Early applicants score high with the jury.
+1860	That's exactly why I trust you.
+1861	That's it! Open the scrap area and revive a few bodies. Stop by the scrap yard too, see what turns up.
+1862	Worker Training
+1863	Worker speed +25%
+1864	Your workers
+1865	Requirements not met yet
+1866	Chassis, engine, body... it's all in the workshop. Now that car will breathe.
+1867	Chef Ayla
+1868	City Hatchback
+1869	City car, city star ✨
+1870	Mud monsters back from a rally outside the city are coming!
+1871	City earnings
+1872	Talk of the town
+1873	Stripe / wrap
+1874	Your complaint is on record. If proof is provided, Mavi Köpük will be disqualified. You focus on your work.
+1875	Weekend in Şile
+1876	Not now
+1877	Now that's it. I'll take it in installments, I'm human too. First installment ₺1,500.
+1878	Now I have the coolest taxi in the city. I'll tell everyone about you!
+1881	Current effects
+1882	Not right now
+1883	Can't call right now
+1884	ŞİŞLİ PREMIUM DETAIL
+1885	now, one time
+1886	— a free project!
+1887	— more customers will come
+1888	— the flawless run is gone.
+1889	₺1,500 cash
+1890	Earn ₺15,000
+1891	₺25,000 cash
+1892	Earn ₺30,000 (ParlakPro is losing money)
+1893	Earn ₺40,000
+1894	₺5,000 cash
+1895	I'll give you ₺5,000 cash, no haggling.
+1896	Earn ₺500
+1897	₺8,000 cash
+1898	⏳ You served tea: customers +
+1900	▶ Start chapter
+1901	▶ Next chapter
+1902	★ Finish chapter
+1903	☕ Your regular is in front of the shop
+1904	⚠️ Bill overdue: +10% and electricity restricted
+1905	⛴️ Gulf
+1906	✉️ Support
+1907	✓ Claimed
+1908	✓ Open
+1909	✓ No hidden faults
+1910	✓ All bills paid
+1911	✓ Done
+1912	⭐ Fame bonus: customers
+1913	⭐, daily royalty
+1914	🌅 Anatolia
+1915	🌉 Europe
+1916	🌟 Celebrity customer:
+1917	🌟 Celebrity · 🔑
+1918	🌧️ Rain started: more muddy customers
+1919	🎁 Daily gift: +₺
+1920	🎨 Theme
+1921	🎫 Card Points
+1922	🎫 Card mission done:
+1923	🎫 Master Card active
+1924	🎫 Master Card active! Master path unlocked
+1925	🎫 Get the Master Card ·
+1926	🎫 Master Card level
+1927	🎫 Master Card reward
+1928	🎯 Goal done:
+1929	🎲 Suggest another caption
+1930	🎲 Suggest
+1931	🏁 Switch to free play
+1932	🏅 Reputation Lv.
+1933	🏆 +1 showcase spot
+1934	🏆 All of today's goals done! +1 Mastery Point
+1935	🏖️ Peninsula
+1936	🏚️ The scrap yard is waiting for you
+1937	🏚️ New scrap round and listings
+1938	🏛️ Center
+1939	🏢 Handed over
+1940	🏢 Hand over and
+1941	🏢 Franchise royalty +₺
+1942	🏢 Franchise royalty paid in
+1943	🏪 Shop
+1944	🏭 Industry
+1945	👀 Preview
+1946	👑 VIP customer at the door
+1947	👑 VIP · 🔑
+1948	💎 Plenty of rares
+1949	💯 FLAWLESS
+1950	💰 The till is full!
+1951	💰 When the till fills: your workers' earnings are waiting for you
+1952	💸 Installment paid
+1953	📄 Privacy policy
+1954	📅 Appointment:
+1956	📈 DYNO — tap in the green!
+1957	📋 Detailed report is in
+1958	📋 Inspection:
+1959	📍 You are here
+1960	📖 Story complete
+1961	📖 Story reward
+1962	📖 Go to story
+1963	📖 Next:
+1964	📦 Storage full
+1965	📱 Call: "Come over, we're waiting for you"
+1966	📳 Vibration
+1967	📸 Share!
+1968	📸 Shared! Likes are coming in…
+1971	📺 Rewarded ad (TEST)
+1972	📺 Watch
+1973	🔊 Sound
+1974	🔍 Damage check: move the magnifier over the car ·
+1975	🔑 10 Golden Keys
+1976	🔑 40 Golden Keys
+1977	🔑 Your Golden Key gift is ready
+1978	🔑 Key
+1979	🔑 Not enough keys
+1980	🔑 Order through contacts
+1981	🔑 Storage shelf refilled
+1982	🔑 Tip: the seller
+1983	🔒 23:00 — the door is closed, finish the jobs inside
+1984	🔒 This option unlocks with a cosmetic theme — Store
+1985	🔒 Unlocks with a franchise
+1986	🔒 Closing
+1987	🔓 Unlock
+1988	🔔 22:30 — last customers, closing soon
+1989	🔔 Notifications
+1990	🔔 Notifications on
+1991	🔥 RUSH HOUR
+1992	🔥 Rush hour is coming!
+1993	🗑️ Reset save
+1994	🚗 Go
+1995	🚚 Free express delivered
+1996	🛍️ Restore purchases
+1997	🛠️ Project:
+1998	🛡️ Privacy and ad preferences
+1999	🤝 Deal:
+2000	🤝 New listings are in
+2001	🧪 Test purchase
+2002	🧽 Flawless craftsmanship · 🔧 scrap restoration · bookings via DM
+2003	🧽 Customers are queueing at the door

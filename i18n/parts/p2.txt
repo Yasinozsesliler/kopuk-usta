@@ -1,0 +1,248 @@
+520	Open your shop
+521	Your shop's name
+522	Plain
+523	Wedding season
+524	Mud outside, mirror inside 🌧️
+525	INSPECTION NOTE
+526	BEST VALUE
+528	Legendary Coupé
+529	Required for the Legendary Coupé. Can't be bought — it comes from a regular.
+530	Legendary shop
+531	Legendary! I'll recommend you to everyone.
+532	Aegean
+533	Captain Ege
+534	Aegean Summer
+535	Aegean Summer: Turquoise Pickup
+536	Star of the Aegean
+537	Meh, it'll do.
+538	Team spirit! In the Aegean we call this "being in the same boat."
+539	Budget
+540	Missing balance
+541	Inspection value
+542	If you buy without an inspection, be ready for surprises.
+543	Express
+544	Extra scrap round
+545	Extra round
+546	Handwork isn't nostalgia, Mr. Kaan, it's quality.
+547	Electricity
+549	Great job master, the headlights are sparkling!
+550	Elite
+551	Great work, thanks for your care ✨
+552	Envoy
+553	Embassy plates, official cars: lots of VIPs, short patience, plenty of luxury.
+554	Embassy reception
+555	Embassies
+556	Labor
+557	Retired museum director
+558	Old faithful sedan
+559	Real estate
+561	At least 2 characters
+562	At most
+563	At most 3 projects
+564	Highest reward scale
+566	Epoxy
+567	You hit too early!
+569	Tradesman's Pickup
+570	The tradesman's workhorse. Customers say "one of us": tips +3%.
+571	The tradesman's old faithful is sparkling 🛻
+572	Kid! Someone emptied your storage last night and punctured the shampoo drums! A blue hoodie on the cameras...
+573	Kid, salt has eaten the body and rust has taken over. Give it a scrub.
+574	Kid... when your father opened this shop he dreamed of Istanbul. You dream of Türkiye.
+575	Kid... there are no lies in your father's shop. But it's your call.
+576	FRANCHISE HANDOVER
+577	FRANCHISE STAR
+578	Factory fresh
+579	Factories and the industrial estate: pickups, vans, rare bodies. The scrap yard starts open.
+580	Headlights sparkling!
+581	Replace the headlight
+582	Bills
+583	Tiles
+584	Too much air! Let some out and try again.
+585	Not bad master, nice job.
+586	Not bad! Your father was this meticulous on his first day too. Don't forget the corners.
+587	You're doing well. But the festival isn't over yet.
+588	Master Ferit
+589	Prove it to Ferit: restore 8 wrecks
+590	The festival's over, your turn! The Kordon crowd is talking about your stand.
+591	Complete 2 contracts during the festival
+592	Festival revenue: ₺60,000
+593	Fiberglass Coupé
+594	Required for the Fiberglass Coupé project.
+595	Final round: flawless craftsmanship, customer satisfaction and the collection. The jury will check every detail.
+596	Finale: gold rims, purple neon. And put it on the dyno, let's see the horsepower!
+597	Price
+598	Price War
+599	What's the price? Sent you a DM 📩
+600	Set your price level to Premium
+601	Name your price, I'm buying 💸
+602	Price x
+603	Your price decides who comes to the shop. Higher levels unlock as your reputation grows. Now:
+604	Make your price premium and your work premium too. The right customer pays the right price.
+605	Photogenic
+606	Franchise Star
+607	Franchise handover
+608	Franchise ready →
+609	Expand to Ankara with a franchise (Holding)
+610	Expand to İzmir with a franchise (Holding)
+611	Franchise royalty (tomorrow)
+613	Fair Day
+614	The fair is on Saturday. Revive the Başkent 61 and display it in the showcase. Ankara has waited 60 years for this.
+615	Collectors are flocking to the scrap yard before the fair.
+616	Footballer Emre
+617	Fuchsia
+618	Brush power +15%
+619	Brush size +8%
+620	Art with a brush 🖌️
+621	Pistachio
+623	Galata Tower
+624	Gallery
+625	Garage
+626	He has 14 classics in his garage. He knows every story by heart and can't stand non-original parts.
+627	Night
+628	He starts the engine at midnight and stops at the dawn prayer. If his car isn't spotless, he won't take passengers.
+629	Night Owl
+630	The shop is closed at night. A new theme, contract and goals await you tomorrow.
+631	Midnight blue
+632	We won't disturb you at night, a few a day at most. You can turn them off in Settings.
+633	Jet black
+634	Night shift
+635	Night-shift taxi driver
+636	From the night shift 🌙
+637	Great night shot 🌙
+638	Night: few but generous customers, more Special Requests
+639	Come over, I'm waiting
+640	Come over, I'm waiting 👍
+641	Wedding cars to decorate: lots of requests for rims, neon and stripes.
+642	Upgrade
+643	Wide Header
+644	Required part:
+645	Back
+646	No purchases found to restore
+647	Real value ≈
+648	Real customers have started writing reviews! One even says "as meticulous as in my grandpa's day" ❤️
+649	Let's answer with real customers.
+650	You're late!
+651	Interstitial ad (TEST)
+652	Expenses
+653	Go
+654	Gone
+656	Privacy preferences open in the phone version
+657	You make me proud, kid.
+658	He was proud, kid. He didn't want to be a burden to you.
+659	DAYS LEFT
+660	GOOD MORNING ·
+661	DAILY ROYALTY
+662	TODAY'S CONTRACT ·
+663	Post
+664	Followers from posts +30%
+665	See? When the shutter opens, the neighborhood wakes up too.
+666	See? VIPs don't look for discounts, they look for care.
+667	Did you see?! A huge ParlakPro is opening on the corner. They have branches everywhere.
+668	Missions progress by themselves as you play.
+669	Visual & Social Brand
+670	By Eye
+671	The dent left no trace 👌
+672	Fix the dent
+673	Day
+674	Sunset
+675	Sunset
+676	Day complete
+677	Did you update? There's no such thing!
+678	Once a day ·
+679	Daytime
+680	Daily
+681	Daily free key
+682	Daily goals
+683	Daily gift
+684	Today's 3 goals
+685	Job of the day
+686	Today's earnings doubled: +
+687	Today's earnings x2
+688	Today's contract
+689	You've earned their trust. Now go to OSTİM. Master Ferit is tough but honest.
+690	Trusted master
+692	Güvenpark rush: a queue at the door!
+693	A good day.
+694	ENTRANCE
+695	HIDDEN FAULT!
+696	GOLDEN HORN
+697	Ha ha, you drive a hard bargain! Fine, deal.
+698	Accountant on weekdays, track rat on weekends. He has 40k followers on Köpükgram.
+699	There's room on the weekend, come by!
+700	Weekly
+701	Hah! I like that. Open a shop in OSTİM, revive the wrecks, work flawlessly. Let's see.
+702	Hah! The best corner of the Kordon is yours.
+704	You're right, master. We're going Premium.
+705	You're right! Will you teach me Köpükgram?
+706	People's favorite
+708	Mustard
+709	Great
+710	Great! I'm putting your card on the tables 🤝
+711	You're amazing, I'm coming!
+712	Maps
+713	Captain Hasan
+714	Like the damage record was erased 🛠️
+715	Damage assessment
+716	Cleanest vehicle on the route 🚐
+717	Weather
+718	Weather & events
+719	Weather and time
+720	Live your life
+721	Live your life — prestige reflects on Köpükgram and VIPs
+722	No, let's give discounts too. We can't lose customers.
+723	No. I'll go to Ankara under my own name too.
+724	Applying right now, Captain!
+725	No bills yet. Every day at 09:00 rent, water, electricity and tax come in.
+726	No posts yet. Your first post brings followers!
+727	No messages yet. Regulars and district events write here.
+728	No projects yet. Buy a body from "Listings" or dig through the Scrap Yard.
+729	Pay all
+730	3 new listings every day. Hidden faults
+731	One round a day
+732	Each goal
+733	Does every job
+734	Every job uses supplies. If they run out, that step slows a lot, no tips and your rating drops. Normal shipping 20-35 s, express instantly.
+735	Each district's stall has different special parts. Parts you can't find for 🔑
+736	Everyone wants their car to shine!
+737	Everyone in turn. But we'll do the official cars flawlessly too.
+738	Balanced flow, for everyone.
+739	Everyone has a price. Let's look at your numbers: reputation, revenue, showcase...
+740	Professor Hikmet
+741	Did Professor Hikmet send you? The chassis is here, yes. But I won't give it to anyone.
+742	Your story progress is saved. You can come back any time from the main menu.
+743	Story mode
+744	Story reward: your father's wooden sign, red awning, warm light.
+745	I'm not happy at all.
+746	Hm. You paid. Honestly, I was hoping to get the keys.
+747	Hmm, you're all business. Fine, I'll pay. But no tag 😒
+748	Sir, I won't take a penny for this job. This is history.
+749	Bring it on. May the highest bid win.
+751	Holding →
+752	Welcome Deniz. You're the head master.
+753	Welcome, kid. Your father opened this shutter every morning for 30 years.
+754	Welcome, kid. Here we don't polish cars, we polish hard work.
+755	Welcome. Competition makes us both better.
+756	Scrap
+757	Scrap comes 35% more often
+758	Scrap & Showcase
+759	Scrap & Restoration
+760	Scrap Area
+761	Open the Scrap Area
+762	Scrap Workshop
+763	Scrap Body
+764	Scrap Market
+765	New bodies at the Scrap Market. Get an inspection, grab the bargain!
+766	Scrap Yard
+767	Sometimes to the scrap area
+768	Scrap open
+769	Scrap painting
+770	Is this what they called scrap? 😏
+771	6% chance to find a special part in scrap jobs
+772	The master who sees gold in a scrap body.
+773	Do 2 rounds at the scrap yard
+774	Do a round at the scrap yard
+775	From scrap to museum 💎
+776	Reborn from scrap 🔧
+777	STORY
+778	STORY MODE
+779	STORY COMPLETE

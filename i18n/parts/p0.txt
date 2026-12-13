@@ -1,0 +1,216 @@
+0	! It's waiting for you in My Projects.
+1	! Claim your reward
+22	" badge!
+23	" badge and a gift. Check the Garage!
+28	"I can import one from Germany for that money!" he said, and left.
+29	"Luxury Showroom" theme
+30	"No way, master,
+31	"Son, a shop isn't a building, it's a promise. The promise you give the customer," he says.
+32	"I'll bring rusty wrecks back to life and sell them," he used to say. His dream was left unfinished.
+33	"Are you kidding me?" The seller left.
+43	 — welcome!
+44	: move here
+45	: you start from scratch with one shop. This cannot be undone.
+46	: all shops are handed over;
+47	 — don't keep customers waiting
+48	 streak
+49	 in settings.
+50	: unlock (
+51	 stays as the transfer share.
+52	: hand over to franchise
+53	 is yours! (request
+54	(instant cash).
+55	(looks at his car) Hm... covered in mud, true. Polish it and I'll drop the installment to ₺3,500.
+56	(shakes your hand) I respect that. Then we're rivals in Ankara.
+57	(at the fairground) Look... people are crying. Their grandfathers used to talk about this car.
+58	(whispering) Don't panic. Do clean work and customers come back with tips. We'll raise the money.
+59	(eyes welling up) I never knew your father, but whoever raised you did a good job.
+60	(laughs) I was expecting that. If your budget's ready, let's begin.
+61	(laughs) We'll see.
+62	(smiles) You're your father's child. He never bowed to anyone either.
+63	(smiles) Maybe I will. I might even invest in your next job.
+64	(each +
+65	(in any district)
+66	(sighs) I understand... but how will you face the old lady next in line?
+67	(to himself) I have to stop this guy before the contest...
+68	(flawless +
+69	(shrugs) Good game. Ankara suits you.
+70	(counts the money) Money talks. But I'd still like to see your skills.
+71	(project slots full, to the scrapyard
+72	(hands over the note) Here. Your father's signature. Let's call ₺300 the price of that stubbornness.
+73	(on the phone) ...the review trick didn't work. Plan B: cut prices even more.
+74	(on the phone) I'm watching from Karaköy, kid. Don't forget the corners.
+75	(on the phone, voice trembling) ...Your father is smiling right now, kid.
+76	(hesitantly) ...Kaan put all his money into Ankara. The branch here is losing money.
+77	(long silence) ...Sure, you can sell. But work here for a week first. Then decide.
+78	(face falls) A lawyer? ...Fine, fine. Let's say ₺3,000 and forget the interest.
+79	(takes his hat) Understood. Good luck with your business.
+80	(surprised) I... someone on my team did it. I apologize. I'll play fair in the contest.
+81	) · daily
+82	) · daily goal +
+83	+1 Golden Key
+84	+1 bid
+85	+1 showcase slot
+86	+1 showcase spot
+87	+work
+88	, Rare
+89	, we're open, come on over!
+90	. On a path, each node needs the one before it.
+91	. DAY ·
+92	. Unlock new districts from the map.
+93	. STORY ·
+94	. SEASON
+95	. SEASON ·
+96	. Due tomorrow at 09:00.
+97	. New stop:
+98	. day
+99	. day bills are in: rent, water, electricity and tax total
+100	. day bills:
+101	. season
+102	. season, rewards ×
+103	...Fine. Rent comes up front. But open the scrap yard anyway, don't let your father's grinder rust.
+108	/day (
+109	1 free worker
+110	1 hidden fault found.
+111	1 game day lasts 8 minutes. At night the neon and signs glow; in the rain the floor gets wet.
+112	Satisfy 10 VIP customers
+113	Deliver 10 vehicles
+114	10 vehicles done
+115	Do 10 flawless jobs
+116	Satisfy 12 VIP/official vehicles
+117	12 thousand?! I didn't know about this.
+118	Get 5 stars 15 times
+119	In 1961 a single hand-built prototype was made in Ankara: the Başkent 61. Its parts were scattered across the city. Collect them, revive it, show it at the fair.
+120	2 Golden Keys
+121	Restore 2 Classic/Rare wrecks
+122	2 free workers
+123	2 hidden faults, low value. A bargaining chip!
+124	Hire 2 more workers (Deniz and team)
+125	Make 2 posts (Aylin's café is supporting you)
+126	Hire 2 new workers
+127	Deliver 20 vehicles
+128	Do 20 flawless jobs
+129	21 chapters
+130	Deliver 25 vehicles
+131	3 Mastery Points
+132	Satisfy 3 VIP customers
+133	Restore 3 wrecks
+134	Get 5 stars 3 times
+135	Do 3 flawless jobs
+136	Deliver 3 tuning jobs
+137	Deliver 30 vehicles
+138	Clean 4 SUVs / off-roaders
+139	They spray chemicals for a "4-minute wash" and move on. The paint gets ruined. My conscience wouldn't allow it.
+140	4 stories · dialogue choices
+141	Make 4 posts
+142	I've been at the lathe for 40 years. I don't trust my chassis to polishers from Istanbul.
+143	Deliver 5 vehicles
+144	5 min income +25%.
+145	Restore 5 wrecks
+146	Get 5 stars 5 times
+147	Earned 5 stars ⭐
+148	6 min income +40%.
+149	Get 5 stars 6 times
+150	Make 6 posts (don't let the lies come out)
+151	Deliver 6 taxis
+152	7TH STREET AUTO CARE
+153	7th Street
+154	70s Sedan
+155	8 min income +60%.
+156	Get 5 stars 8 times
+157	Do 8 flawless jobs
+158	Deliver 9 vehicles
+159	9 tarped crates · open 3 · cash, parts, 🔑 or
+160	? Without inspection
+161	BATTERY / FILTER
+162	BUYER'S OFFER
+163	Post an ASMR video too 🎧
+164	Bro, how clean is this 😍
+165	Hey bro! Let's start with the rims, then grow the job 😎
+166	Bro, what shampoo brand is that?
+167	Hasty VIP
+168	Hasty VIPs at the door, tips aplenty.
+169	Steps: grind → parts → paint → polish ·
+171	Barn Find: 60s Sports
+172	Barn Find: Village Pickup
+173	Barn find: 60s Sports!
+174	Barn find: Pickup
+175	Wood
+176	A transit card and patience.
+177	Battery/filter
+178	Connect the battery
+179	Smart. You're more reasonable than your father.
+180	Evening
+181	I'm off to a wedding tonight,
+182	Fits the evening shift.
+183	Evening: after-work rush, more VIPs
+184	Here, a secret of the trade: a patient hand loves rust.
+185	Buy ·
+186	Creditor
+188	Flame
+189	Flame wrap
+191	Underglow + lights
+192	Gold
+193	Golden Key
+194	Golden Key ·
+195	Golden hour
+196	Gold leaf
+197	Low, fast, spotless 🏎️
+198	The buyer backed out
+199	But there's one more thing... I found an old letter in your father's safe. For you.
+200	But I have one more offer. I'm building a franchise network in Ankara... or you build it. Partners instead of rivals?
+201	But careful... There's someone in a suit at the door. Your father's creditor.
+202	But he trusted you. He always said "my kid knows the trade."
+203	Emblem
+204	Home screen
+205	Main color
+207	Key
+208	Bunch of keys
+209	With key
+211	Ankara Collector
+212	Open the second shop in Ankara (OSTİM)
+213	Reputation Lv.2 in Ankara
+214	Not sure if you're done in Ankara, but there's a call from the Aegean. Someone's asking for you.
+215	Let's make a deal: you give my customers a discount, I'll recommend you to them.
+216	Deal, neighbor! 10% off for your café customers.
+217	Deal. The ParlakPro sign comes down, yours goes up. See you in Ankara, partner.
+218	Antifreeze, winter tires and salted roads: get your shop ready before the snow!
+219	Anthracite
+220	Instantly
+222	The car looks factory new!
+223	My car blew up on Köpükgram. I'm leaving you my turbo kit, you'll use it better.
+224	My car has never shined like this. I'll support you in the contest 💖
+225	I'm trusting you with my car, my followers are watching too 😉
+226	You can auction the car or put it in the showcase.
+227	Classic after an off-road trip 🚙
+228	Earnings per vehicle +15%
+229	Vehicles:
+230	Have you seen the backyard? Your father dreamed of opening a scrap workshop there.
+231	What if we rent the backyard out as parking? Quick money.
+232	We have two shops now. Everyone at ParlakPro is talking about you.
+233	Auction
+234	Watch a short ad for +1 bidder in the auction.
+235	Military Off-Roader
+236	Required for the Military Off-Roader.
+237	Never. In a price war the giant wins. We sell quality.
+239	Skip ›
+240	Workshop
+241	Workshop Master
+242	In the workshop
+243	Another project is in the workshop
+244	Take to workshop
+245	Europe
+246	I'll consult my lawyer! (₺800 lawyer fee)
+247	A handful of keys
+248	Settings
+250	Make your first post with Aylin
+251	Shiny as a mirror, I'm gonna comb my hair in it 😂
+252	Exactly! The neighborhood is ours!
+253	Separate save
+254	You also earn: day's 3 goals +
+256	Few customers, very high fees, a flood of luxury cars. Only flawless work accepted.
+257	Orders running-low supplies itself
+258	AUCTION
+259	Open
+107	/day
+206	Anatolia

@@ -1,0 +1,233 @@
+1560	Green
+1561	Me again. Flat tire, and the battery's acting up. Take a look.
+1562	Stay on the line…
+1563	You went off the line! Continue from where you stopped.
+1564	Tired
+1565	Rush Hour 30% more often, +15% earnings
+1566	Rush hour is over
+1567	Customers with high expectations: tuning requests.
+1568	Wash
+1569	Car washer
+1570	Vehicles Washed
+1571	Lightning Bay
+1572	Over the years its parts were scattered. The chassis is in OSTİM, the engine at an auction, the body who knows where...
+1573	Collects the piles, patience +15%
+1574	Floor
+1576	Olive
+1577	Zigzag
+1578	Chain Master
+1579	barn find
+1580	won't go lower.
+1581	instantly
+1582	deliver vehicles
+1583	vehicles
+1584	vehicle +1 · regular streak +
+1585	vehicles come.
+1586	deliver vehicles
+1587	+1 per vehicle
+1588	in the workshop
+1589	light blue
+1590	open? I brought my car."
+1591	unlocked
+1592	unlocked and applied
+1593	bay ·
+1594	is waiting for you in the bays 💰
+1595	started
+1596	free worker
+1597	likes
+1598	likes ·
+1599	likes · ~
+1600	and I'm thinking of some tuning too
+1601	and it needs a small repair too
+1602	finish ★
+1603	ran out! Shop › Storage
+1604	spots free.
+1605	chapter
+1606	min ago
+1607	back to your shop
+1608	open your shop
+1609	with an inspection, cut the price by haggling. The seller's patience: 3 offers.
+1610	handed over to franchise: +
+1611	arrived (booked +30%)
+1612	arrived! Be sure to share it when done
+1613	hidden faults!
+1614	hidden faults)
+1615	posts · fame +
+1616	see them,
+1617	days
+1618	days) only
+1619	days) only. When the season ends, levels and unclaimed rewards reset; the new season's card is bought separately.
+1620	complete daily goals
+1621	complete today's contract
+1622	left
+1623	every day
+1624	account will open too
+1625	came out of the scrap
+1626	inspect a listing
+1627	can be ordered through contacts.
+1628	sold for
+1629	the one you want
+1630	— any room today?
+1631	— I'd like to come in.
+1632	— I need a quick job. Are you free?
+1633	— can I book an appointment?
+1634	jobs)
+1635	worker
+1636	permanent +
+1637	permanent earnings
+1638	earned. Come collect it, or it won't pile up.
+1639	earnings
+1640	times 5 stars
+1641	speech
+1642	flawless jobs
+1643	do flawless jobs
+1644	red
+1645	short ad
+1646	enthusiast
+1647	repair
+1648	repair/tuning jobs
+1649	game money
+1650	— I want it to shine. Are you free?
+1651	posts
+1652	make posts
+1653	the haggling broke down
+1654	haggle
+1655	by haggling
+1658	project car, lots of 🔑 and cash ·
+1659	projects. Finish one first.
+1660	points ·
+1661	points · every
+1662	wants an appointment · Phone › Messages
+1663	windbreaker
+1664	h ago
+1665	yellow
+1666	purchases restored
+1667	districts, bays, workers and upgrades go to the franchise. Your keys, showcase, projects, parts, mastery, life, Köpükgram and themes come with you. Of your cash, 
+1668	district shops
+1669	is waiting for you.
+1670	is my final word."
+1671	followers
+1672	offer, risky
+1673	royalty · 🔑
+1674	theme
+1675	theme,
+1676	stall
+1677	all earnings, permanent
+1678	applied
+1679	stopped by
+1680	is the most I can give."
+1681	in showcase: all earnings +
+1682	x2 earnings
+1683	only this season (
+1684	green
+1685	choose a path
+1686	is on the way!
+1687	on the way (
+1688	{mod} turned out legendary 🏁
+1689	{renk} has never looked so {renk} 🎨
+1690	Another spotless {araba} on the streets of {semt} 🚿
+1691	The best in {semt} is right here
+1692	· Barn find:
+1693	· Skip a level
+1694	· CHAPTER
+1695	· Extra round
+1696	· SCRAP
+1697	· Scrap Yard.
+1698	· FLAWLESS
+1699	· Flawless craftsmanship
+1700	· Followers:
+1701	· Total mastery points:
+1702	· OVERDUE
+1703	· you got
+1704	· you just posted, reach is low
+1705	· opening
+1706	· found for free
+1707	· in hand
+1708	· franchise +
+1709	· late fee +10%
+1710	· may have hidden faults
+1711	· odds for each tarp
+1712	· story chapter +
+1713	· scrap round +
+1714	· first shop
+1715	· request
+1716	· reputation level +
+1717	· earnings +
+1718	· haggle +
+1719	· resets on Monday
+1720	· prestige
+1721	· project +
+1722	· project car +
+1723	· next stop:
+1724	· contract +
+1725	· full level
+1726	· due tomorrow 09:00
+1727	· Reward
+1728	· Reward: 🏅
+1729	· paid
+1730	· all three at once +1 Mastery Point
+1731	· Refresh listings now
+1732	· ✓ DONE
+1733	· 🎫 +80 Card Points
+1734	ÇANKAYA OFFICIAL DETAIL
+1735	CRACK WELD
+1736	ÇEŞME MARINA DETAIL
+1737	Mud Soaked
+1738	Mud league champion 🏆
+1739	Out of the mud, shining like a mirror 🪞
+1741	Anchor
+1742	Bazaar
+1743	Bazaar crowd
+1744	Bazaar and pier crowds: frequent Rush Hours, generous tips.
+1745	Bazaar rush: crowds and tips!
+1746	Crack weld
+1747	Steel
+1748	Steel wristwatch
+1749	Offline x2
+1751	Message from Çeşme
+1752	Tile
+1753	Striped
+1754	Blossom pink
+1755	Looks great! I'll come again.
+1756	Ask too much and the buyer may leave. Every refusal lowers their patience.
+1757	Plane tree
+1758	Apprentice
+1759	Apprentice Tradesman
+1760	PRIVATE BUYER
+1761	PRIVATE BUYER · HAGGLING
+1762	Pay
+1763	Unpaid
+1764	Unpaid bill
+1765	If it's not paid, you leave the shop keys with me. Simple.
+1766	Reward
+1767	Reward x
+1768	Reward:
+1769	Rewards
+1770	First "
+1771	You tell us the before / after difference 👀
+1772	Open the Scrap Area first
+1773	First tell me ParlakPro's secrets.
+1774	First from the yard
+1775	Earn trust in this city first. Ankara's people are cautious; they open up once they see your work.
+1776	Name your shop first
+1777	Post the before shot too 😄
+1778	Work first, advertising later.
+1779	First let's show the neighborhood your shop is open. Wash a few cars, put some money in the till.
+1780	Touch the clamp first, then the right terminal: red → (+), black → (−).
+1781	I want to see the note first!
+1782	Let me get to know İzmir first, then we'll see.
+1783	I'd love to see the before
+1784	Polish 8 priority official cars
+1785	Suggest
+1786	Special Request
+1787	Special part
+1788	Special parts & badges
+1789	Student houses and family apartments: calm pace, loyal customers.
+1790	Fee
+1791	No fee, I'll polish your car for free. The video is enough.
+1792	Famous workshop
+1793	We hosted a famous guest 🌟
+1794	Celebrity customer
+1795	Celebrities choose this place too 🌟
+1798	Upper Tier
+1799	is very dirty 😅 Can you look at it if I come now?

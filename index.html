@@ -148,7 +148,7 @@
               <span class="at"><b>Ayarlar</b><small>Ses · Titreşim</small></span>
             </button>
           </nav>
-          <footer class="m-foot">Sürüm 1.0</footer>
+          <footer class="m-foot">Sürüm 1.1</footer>
         </section>
       </div>
     </div>
@@ -216,6 +216,11 @@
     <div id="hand" class="hidden">👆</div>
   </div>
 
-  <script type="module" src="src/main.js"></script>
+  <script type="module">
+    // Dil: telefon/tarayıcı Türkçe ise Türkçe, değilse İngilizce (?lang=en|tr ile zorlanabilir)
+    const q = new URLSearchParams(location.search).get('lang');
+    const en = q ? q === 'en' : !/^tr/i.test(navigator.language || 'tr');
+    import(en ? './src-en/main.js' : './src/main.js').catch(() => import('./src/main.js'));
+  </script>
 </body>
 </html>
