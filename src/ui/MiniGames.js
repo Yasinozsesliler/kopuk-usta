@@ -154,7 +154,7 @@ class Screws {
   }
   down(p) {
     if (this.finished || this.swap > 0) return;
-    const i = this.pos.findIndex(([x, y]) => Math.hypot(p.x - x, p.y - y) < 30);
+    const i = this.pos.findIndex(([x, y]) => Math.hypot(p.x - x, p.y - y) < 46);
     if (i < 0) return;
     const want = this.phase === 0 ? this.order[this.next] : this.order[3 - this.next];
     if (i !== want) { this.mistakes++; this.host.hint('Yanlış vida! Sıraya dikkat.', 'bad'); this.host.sfx('deny'); return; }
@@ -227,7 +227,7 @@ class Weld {
     this.len = this.path.reduce((a, p, i) => i ? a + Math.hypot(p[0] - this.path[i - 1][0], p[1] - this.path[i - 1][1]) : 0, 0);
   }
   at(d) { let acc = 0; for (let i = 1; i < this.path.length; i++) { const a = this.path[i - 1], b = this.path[i], L = Math.hypot(b[0] - a[0], b[1] - a[1]); if (acc + L >= d) { const t = (d - acc) / L; return [lerp(a[0], b[0], t), lerp(a[1], b[1], t)]; } acc += L; } return this.path[this.path.length - 1]; }
-  down(p) { const [x, y] = this.at(this.prog); if (Math.hypot(p.x - x, p.y - y) < 34) { this.on = true; this.host.hint('Yoldan çıkma…'); } }
+  down(p) { const [x, y] = this.at(this.prog); if (Math.hypot(p.x - x, p.y - y) < 48) { this.on = true; this.host.hint('Yoldan çıkma…'); } }
   move(p) {
     if (!this.on || this.finished) return;
     // ilerleme: imleç, yolun bir sonraki bölümüne yakınsa ilerler
@@ -235,7 +235,7 @@ class Weld {
     for (let d = this.prog; d <= Math.min(this.len, this.prog + 40); d += 2) { const [x, y] = this.at(d); if (Math.hypot(p.x - x, p.y - y) < 22) best = d; }
     const [cx, cy] = this.at(this.prog), dist = Math.hypot(p.x - cx, p.y - cy);
     if (best > this.prog) { this.prog = best; this.off = 0; if (Math.random() < 0.5) this.host.sfx('weld'); for (let k = 0; k < 2; k++) this.sparks.push({ x: p.x, y: p.y, vx: (Math.random() - 0.5) * 160, vy: -Math.random() * 160, t: 0.5 }); }
-    else if (dist > 40) { this.on = false; this.mistakes++; this.host.hint('Yoldan çıktın! Kaldığın yerden devam et.', 'bad'); this.host.sfx('deny'); }
+    else if (dist > 52) { this.on = false; this.mistakes++; this.host.hint('Yoldan çıktın! Kaldığın yerden devam et.', 'bad'); this.host.sfx('deny'); }
     if (this.prog >= this.len - 3) { this.finished = true; this.on = false; this.score = scoreOf(this.mistakes); this.host.hint('Dikiş sapasağlam!', 'good'); this.host.sfx('install'); }
   }
   up() { this.on = false; }
@@ -267,10 +267,10 @@ class Battery {
   }
   down(p) {
     if (this.finished) return;
-    if (this.done.red && this.done.black) { const [bx, by] = [this.host.w / 2, this.host.h * 0.6]; if (Math.hypot(p.x - bx, p.y - by) < 34) { this.finished = true; this.score = scoreOf(this.mistakes, 0.25); this.host.sfx('rev'); this.host.hint('Motor çalıştı!', 'good'); } return; }
-    for (const k of ['red', 'black']) if (!this.done[k] && Math.hypot(p.x - this.clamps[k][0], p.y - this.clamps[k][1]) < 30) { this.sel = k; this.host.sfx('click'); return; }
+    if (this.done.red && this.done.black) { const [bx, by] = [this.host.w / 2, this.host.h * 0.6]; if (Math.hypot(p.x - bx, p.y - by) < 50) { this.finished = true; this.score = scoreOf(this.mistakes, 0.25); this.host.sfx('rev'); this.host.hint('Motor çalıştı!', 'good'); } return; }
+    for (const k of ['red', 'black']) if (!this.done[k] && Math.hypot(p.x - this.clamps[k][0], p.y - this.clamps[k][1]) < 46) { this.sel = k; this.host.sfx('click'); return; }
     if (!this.sel) return;
-    for (const t of ['+', '−']) if (Math.hypot(p.x - this.terms[t][0], p.y - this.terms[t][1]) < 30) {
+    for (const t of ['+', '−']) if (Math.hypot(p.x - this.terms[t][0], p.y - this.terms[t][1]) < 46) {
       const ok = (this.sel === 'red' && t === '+') || (this.sel === 'black' && t === '−');
       if (ok) { this.done[this.sel] = true; this.sel = null; this.host.sfx('install'); if (this.done.red && this.done.black) this.host.hint('Bağlantı tamam — MARŞ\'a bas!'); }
       else { this.mistakes++; this.spark = 1; this.sel = null; this.host.sfx('angry'); this.host.hint('Kıvılcım! Ters kutup.', 'bad'); }
