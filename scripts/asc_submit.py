@@ -34,7 +34,14 @@ if b['attributes'].get('usesNonExemptEncryption') is None:
     req('PATCH','/v1/builds/'+bid,json={'data':{'type':'builds','id':bid,'attributes':{'usesNonExemptEncryption':False}}}); print('encryption set')
 # 2) sürüm
 vs=req('GET',f'/v1/apps/{AID}/appStoreVersions',params={'filter[platform]':'IOS','limit':10})['data']
-v=next(x for x in vs if x['attributes']['versionString']==VER); VID=v['id']; print('version',VID,v['attributes']['appStoreState'])
+v=next((x for x in vs if x['attributes']['versionString']==VER),None)
+if not v:
+    v=req('POST','/v1/appStoreVersions',json={'data':{'type':'appStoreVersions','attributes':{'platform':'IOS','versionString':VER,'releaseType':'AFTER_APPROVAL'},'relationships':{'app':{'data':{'type':'apps','id':AID}}}}})['data']; print('version created',VER)
+VID=v['id']; print('version',VID,v['attributes']['appStoreState'])
+WN=os.environ.get('WHATS_NEW','')
+if WN:
+    for lo in req('GET',f'/v1/appStoreVersions/{VID}/appStoreVersionLocalizations')['data']:
+        req('PATCH','/v1/appStoreVersionLocalizations/'+lo['id'],json={'data':{'type':'appStoreVersionLocalizations','id':lo['id'],'attributes':{'whatsNew':WN}}}); print('whatsNew',lo['attributes']['locale'])
 # Çin anakarası mağazasından çıkar (yeni uygulamalar için Çin uyumluluk formları istenmesin)
 try:
     av=req('GET',f'/v1/apps/{AID}/appAvailabilityV2')['data']; tas=req('GET',f"/v2/appAvailabilities/{av['id']}/territoryAvailabilities",params={'limit':200,'include':'territory'})

@@ -100,7 +100,7 @@ jobs:
           xcodebuild -exportArchive -archivePath $RUNNER_TEMP/App.xcarchive \
             -exportOptionsPlist $RUNNER_TEMP/ExportOptions.plist -exportPath $RUNNER_TEMP/export \
             $AUTH 2>&1 | tee $RUNNER_TEMP/log/export.log | tail -40
-          echo "TestFlight'a yüklendi: 1.0 (${{ github.run_number }})" | tee $RUNNER_TEMP/log/RESULT.txt
+          echo "TestFlight'a yüklendi: 1.0.1 (${{ github.run_number }})" | tee $RUNNER_TEMP/log/RESULT.txt
 
       - name: Günlüğü ios-log dalına yaz
         if: always()

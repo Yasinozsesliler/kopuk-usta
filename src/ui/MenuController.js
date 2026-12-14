@@ -415,7 +415,7 @@ export class MenuController {
          <button class="btn setrow" id="setPolicy">📄 Gizlilik politikası</button>
          <button class="btn setrow" id="setSupport">✉️ Destek</button>
          <button class="btn setrow danger" id="setReset">🗑️ Kaydı sıfırla</button>
-         <p class="ver">Sürüm 1.0 · ${g.mode === 'story' ? 'Hikâye modu' : 'Serbest oyun'}</p>`;
+         <p class="ver">Sürüm 1.0.1 · ${g.mode === 'story' ? 'Hikâye modu' : 'Serbest oyun'}</p>`;
     this.el.setList.querySelectorAll('[data-k]').forEach((b) => b.addEventListener('click', () => {
       S[b.dataset.k] = b.dataset.k === 'notifications' && !g.notify.granted ? true : !S[b.dataset.k]; g.applySettings(); g.save();
       if (b.dataset.k === 'notifications' && S.notifications && !g.notify.granted) { g.notify.asked = true; g.notify.enable().then(() => this.renderSettings()); }
