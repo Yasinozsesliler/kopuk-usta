@@ -57,5 +57,6 @@ export function setupTelemetry(game) {
   on('ad:rewarded', (d) => track('ad_rewarded', { placement: d.placement, ok: d.ok ? 1 : 0 }));
   on('ad:interstitial', (d) => track('ad_interstitial', { trigger: d.trigger }));
   on('iap:purchased', (d) => track('iap_purchase', { product: d.productId }));
+  on('review:asked', (d) => track('review_asked', { reason: d.reason }));
   on('social:posted', () => track('social_post', { day: day() }));
 }

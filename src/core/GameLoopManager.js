@@ -47,7 +47,7 @@ import { UIController } from '../ui/UIController.js';
 import { MenuController } from '../ui/MenuController.js';
 import { SocialController } from '../ui/SocialController.js';
 import { pickAdProvider, pickIAPProvider } from '../services/providers.js';
-import { maybeAskReview } from '../services/ReviewPrompt.js';
+import { setupReviewPrompts } from '../services/ReviewPrompt.js';
 
 const SAVE_KEY = 'oto_yikama_hurda_v1'; // aynı anahtar; SaveSystem.migrate v1/v2 → v3 çevirir
 // v1.2b — OYUN MODLARI: 'free' (serbest oyun) ve 'story' (hikâye modu) AYRI kayıtlarda yaşar.
@@ -129,8 +129,7 @@ export class GameLoopManager {
     this.socialT = 0;
     this.tutorial = new TutorialManager(this);
     // v1.3 değerlendirme: bölüm bitince ya da iyi geçen bir günün sonunda (sadece telefonda)
-    this.bus.on('story:chapter', () => maybeAskReview(this, 'story'));
-    this.bus.on('day:start', () => { if (this.days.day >= 3) maybeAskReview(this, 'day'); });
+    setupReviewPrompts(this);   // v1.0.1 mutlu anlarda Apple puan penceresi
     this.feedback = new FeedbackDirector(this);
     this.saveTimer = 0;
     this.pendingWelcome = null; // menüden çıkınca gösterilecek çevrimdışı/yarım iş bildirimi
