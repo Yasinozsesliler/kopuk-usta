@@ -163,7 +163,7 @@ export class MonetizationManager {
     let res = { success: false };
     try { res = await this.iap.purchase(productId); } catch { /* yoksay */ }
     this.busy = false;
-    if (res.success) this.grant(productId);
+    if (res.success) { this.grant(productId); this.g.bus.emit('iap:purchased', { productId }); }
     return res.success;
   }
 

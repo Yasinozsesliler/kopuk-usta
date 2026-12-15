@@ -77,6 +77,11 @@ jobs:
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
             CURRENT_PROJECT_VERSION=${{ github.run_number }} \
             $AUTH archive 2>&1 | tee $RUNNER_TEMP/log/archive.log | tail -40
+          # Crashlytics: çökme raporları okunabilsin diye dSYM'leri Firebase'e yükle (başarısız olsa da yayın durmaz)
+          UPS=$(find ~/Library/Developer/Xcode/DerivedData -path '*firebase-ios-sdk/Crashlytics/upload-symbols' -type f 2>/dev/null | head -1)
+          if [ -n "$UPS" ] && [ -d "$RUNNER_TEMP/App.xcarchive/dSYMs" ]; then
+            chmod +x "$UPS"; "$UPS" -gsp ios/App/App/GoogleService-Info.plist -p ios "$RUNNER_TEMP/App.xcarchive/dSYMs" 2>&1 | tail -5 | tee $RUNNER_TEMP/log/dsym.log || true
+          else echo "upload-symbols bulunamadı ($UPS)" | tee $RUNNER_TEMP/log/dsym.log; fi
           APP=$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app
           for fw in "$APP"/Frameworks/*.framework; do
             [ -d "$fw" ] || continue

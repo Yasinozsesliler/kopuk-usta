@@ -26,7 +26,13 @@ chk(icon.size == (1024, 1024) and icon.mode == 'RGB', f'App simgesi 1024x1024 ve
 pbx = open('ios/App/App.xcodeproj/project.pbxproj').read()
 chk('PrivacyInfo.xcprivacy in Resources' in pbx, 'PrivacyInfo projeye eklenmemiş')
 chk(re.search(r'PRODUCT_BUNDLE_IDENTIFIER = com\.ozsstudio\.kopukusta;', pbx), 'Bundle ID yanlış')
+gsp = plistlib.load(open('ios/App/App/GoogleService-Info.plist', 'rb'))
+chk(gsp.get('BUNDLE_ID') == 'com.ozsstudio.kopukusta' and gsp.get('GOOGLE_APP_ID', '').startswith('1:'), 'GoogleService-Info.plist bu uygulamaya ait değil')
+chk('GoogleService-Info.plist in Resources' in pbx, 'GoogleService-Info.plist projeye eklenmemiş')
+mine = {t['NSPrivacyCollectedDataType'] for t in plistlib.load(open('ios/App/App/PrivacyInfo.xcprivacy', 'rb')).get('NSPrivacyCollectedDataTypes', [])}
+chk({'NSPrivacyCollectedDataTypeCrashData', 'NSPrivacyCollectedDataTypeProductInteraction'} <= mine, 'Firebase var ama gizlilik bildiriminde çökme/etkileşim verisi yok')
 nat = open('src/config/native.js').read()
+chk(not re.search(r"iosApiKey:\s*'appl_X", nat), 'native.js: RevenueCat anahtarı yer tutucu')
 chk(re.search(r'testing:\s*false', nat), 'native.js: AdMob test modu açık')
 if err:
     print('ÖN KONTROL BAŞARISIZ:'); [print(' -', e) for e in err]; sys.exit(1)
