@@ -1,0 +1,4 @@
+Successfully submitted symbols for architecture arm64 with UUID 93ec72512ff63373974c393b354dca44 in dSYM: /Users/runner/work/_temp/App.xcarchive/dSYMs/Cordova.framework.dSYM/Contents/Resources/DWARF/Cordova
+Successfully submitted symbols for architecture arm64 with UUID eb60e93440d434b88b6d9eed9ae27b51 in dSYM: /Users/runner/work/_temp/App.xcarchive/dSYMs/App.app.dSYM/Contents/Resources/DWARF/App
+Successfully submitted symbols for architecture arm64 with UUID e18644be2cf23d8687db8d61df1353e9 in dSYM: /Users/runner/work/_temp/App.xcarchive/dSYMs/Capacitor.framework.dSYM/Contents/Resources/DWARF/Capacitor
+[32mSuccessfully uploaded Crashlytics symbols[0m
