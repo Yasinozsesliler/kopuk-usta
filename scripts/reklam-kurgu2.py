@@ -43,23 +43,42 @@ def kalp(fr, x, y, r, renk=(80, 60, 255), op=1.0):
     pts = np.array([[x - r * 1.02, y + r * 0.15], [x + r * 1.02, y + r * 0.15], [x, y + r * 1.25]], np.int32); cv2.fillPoly(ov, [pts], renk, cv2.LINE_AA)
     return cv2.addWeighted(ov, op, fr, 1 - op, 0)
 HARITA = cv2.imread(f'{HD1}/harita.jpg'); MENU = cv2.imread(f'{HD1}/menu.jpg'); DUK = cv2.imread(f'{HD}/dukkan.jpg')
-PIN = (0.453, 0.477)
+PIN = (0.467, 0.478)
 B = {'A': (0, 4.4), 'B': (4.4, 6.0), 'C': (6.0, 7.2), 'D': (7.2, 9.27), 'E': (9.27, 12.87), 'F': (12.87, 16.2), 'G': (16.2, 20.4)}
 TOPLAM = 20.4
 rng = np.random.default_rng(3); KALPLER = [(rng.uniform(150, 930), rng.uniform(0, 3.4), rng.uniform(40, 80), rng.uniform(-60, 60)) for _ in range(26)]
 def cerceve(T):
     if T < B['A'][1]:
         t = T
-        z = lin(t, 0, 3.4, 1.6, 2.8) * (1 + 1.6 * ease((t - 3.5) / 0.9) if t > 3.5 else 1)
-        cx = lin(t, 0, 3.4, 0.47, PIN[0]); cy = lin(t, 0, 3.4, 0.48, PIN[1])
+        # 0–0,9: karanlık harita, kilitli semtler kırmızı nabız; 0,9: ışık Karaköy'e döner; 3,5+: dalış
+        z = lin(t, 0, 3.4, 1.55, 2.6) * (1 + 1.6 * ease((t - 3.5) / 0.9) if t > 3.5 else 1)
+        cx = lin(t, 0.9, 3.4, 0.45, PIN[0]); cy = lin(t, 0.9, 3.4, 0.46, PIN[1])
         fr, (s, x0, y0) = kapla(HARITA, z, cx, cy)
-        px, py = (PIN[0] * HARITA.shape[1] - x0) * s, (PIN[1] * HARITA.shape[0] - y0) * s
-        for k in range(2):
-            u = ((t * 1.1 + k * 0.5) % 1)
-            if t > 0.4: cv2.circle(fr, (int(px), int(py)), int(30 + u * 160), (60, 200, 255), max(2, int(10 * (1 - u))), cv2.LINE_AA)
-        fr = flas(fr, t, 4.2, 0.9, 0.35)
-        b1, o1 = pop(t, 0.3, 2.45, 104); b2, o2 = pop(t, 2.5, 4.3, 120)
-        return yazi(fr, [('HER ŞEY', 540, 270, b1 * 0.9, (255, 255, 255), 9, o1), ('BURADA BAŞLADI', 540, 390, b1, (255, 214, 10), 10, o1), ('KARAKÖY', 540, 330, b2, (255, 214, 10), 11, o2)])
+        ek = lambda u, v: ((u * HARITA.shape[1] - x0) * s, (v * HARITA.shape[0] - y0) * s)
+        px, py = ek(*PIN)
+        # spot ışığı: önce geniş ve loş, 0,9'da Karaköy'e daralır
+        yy, xx = np.mgrid[0:H:4, 0:W:4]
+        r = lin(t, 0.85, 1.15, 1400, 330) if t < 3.3 else lin(t, 3.3, 4.0, 330, 1600)
+        karan = lin(t, 0, 0.3, 0.88, 0.62) if t < 0.85 else 0.72
+        if t > 3.6: karan = lin(t, 3.6, 4.1, 0.72, 0)
+        d = np.sqrt((xx - px) ** 2 + (yy - py) ** 2)
+        m = np.clip((d - r * 0.6) / (r * 0.6), 0, 1) * karan
+        m = cv2.resize(m.astype(np.float32), (W, H))[..., None]
+        if t < 0.85: m = np.full_like(m, lin(t, 0, 0.3, 0.88, 0.55))
+        fr = (fr * (1 - m)).astype(np.uint8)
+        KILIT = [(0.180, 0.4176), (0.407, 0.4069), (0.513, 0.3924), (0.678, 0.4364), (0.706, 0.548)]
+        for k, (u, v) in enumerate(KILIT):
+            a = 0.12 + k * 0.13
+            if a < t < 2.4:
+                qx, qy = ek(u, v); w = ((t - a) * 1.6) % 1
+                cv2.circle(fr, (int(qx), int(qy)), int(40 + w * 70), (60, 60, 255), max(2, int(9 * (1 - w))), cv2.LINE_AA)
+        if t > 0.9:
+            for k in range(2):
+                u = ((t * 1.1 + k * 0.5) % 1)
+                cv2.circle(fr, (int(px), int(py)), int(30 + u * 170), (60, 200, 255), max(2, int(11 * (1 - u))), cv2.LINE_AA)
+        fr = flas(fr, t, 0.9, 0.35, 0.2); fr = flas(fr, t, 4.2, 0.9, 0.35)
+        b0, o0 = pop(t, 0.05, 0.9, 96); b1, o1 = pop(t, 0.95, 2.6, 100); b2, o2 = pop(t, 2.65, 4.3, 120)
+        return yazi(fr, [('5 SEMT KİLİTLİ...', 540, 330, b0, (255, 90, 90), 10, o0), ('AMA HER ŞEY', 540, 270, b1 * 0.85, (255, 255, 255), 9, o1), ('BURADA BAŞLADI', 540, 390, b1, (255, 214, 10), 10, o1), ('KARAKÖY', 540, 330, b2, (255, 214, 10), 11, o2)])
     if T < B['B'][1]:
         t = T - B['B'][0]
         fr = kirp(DUK, 215, 470, 430, lin(t, 0, 1.6, 1.0, 1.1)); fr = flas(fr, t, 0, 0.7, 0.3)
@@ -114,7 +133,7 @@ ins, fc, lab = [], [], []
 def ekle(src, o, v, f=''):
     i = 1 + sum(1 for x in ins if x == '-i'); ins.extend(src)
     fc.append(f'[{i}:a]{f}{"," if f else ""}adelay={int(o*1000)}|{int(o*1000)},volume={v}[s{i}]'); lab.append(f'[s{i}]')
-for k, o in [('m1', 0.25), ('m2', 2.4), ('m3', 6.0), ('m4', 9.4), ('m5', 13.0), ('k5', 16.5)]: ekle(['-i', f'{SES}/anlatici-{k}.mp3'], o, 1.9)
+for k, o in [('m1', 1.0), ('m2', 3.05), ('m3', 6.0), ('m4', 9.4), ('m5', 13.0), ('k5', 16.5)]: ekle(['-i', f'{SES}/anlatici-{k}.mp3'], o, 1.9)
 ekle(['-i', MUZ], 0, 0.42, 'afade=t=out:st=19.4:d=1')
 def gur(renk, a, b, v, f): ekle(['-f', 'lavfi', '-t', str(b - a), '-i', f'anoisesrc=color={renk}:sample_rate=44100:amplitude=0.6'], a, v, f + f',afade=t=in:d=0.08,afade=t=out:st={max(0, b - a - 0.15)}:d=0.15')
 gur('pink', 6.0, 7.1, 0.5, 'highpass=f=900,lowpass=f=7000,tremolo=f=5:d=0.25')
@@ -122,7 +141,7 @@ gur('brown', 7.2, 8.15, 0.9, 'bandpass=f=700:width_type=h:w=900,tremolo=f=14:d=0
 gur('pink', 8.15, 9.0, 0.5, 'highpass=f=700,lowpass=f=8000')
 gur('white', 13.0, 14.3, 0.3, 'highpass=f=2500,tremolo=f=30:d=0.6')
 gur('pink', 14.4, 15.0, 0.3, 'highpass=f=3000')
-for (f, o, v) in [('swell', 3.0, 0.35), ('whoosh', 4.3, 0.7), ('whoosh', 5.95, 0.5), ('chime', 7.1, 0.6), ('whoosh', 7.2, 0.4), ('chime', 9.0, 0.7), ('cash', 9.1, 0.45), ('whoosh', 9.27, 0.5), ('click', 10.1, 0.5), ('click', 10.75, 0.5), ('chime', 10.8, 0.5), ('whoosh', 12.87, 0.5), ('chime', 15.5, 0.8), ('cash', 15.7, 0.45), ('whoosh', 16.15, 0.6), ('win', 16.3, 0.45)]:
+for (f, o, v) in [('lock', 0.12, 0.6), ('lock', 0.25, 0.55), ('lock', 0.38, 0.55), ('lock', 0.51, 0.55), ('lock', 0.64, 0.6), ('chime', 0.9, 0.7), ('whoosh', 0.85, 0.5), ('swell', 3.0, 0.35), ('whoosh', 4.3, 0.7), ('whoosh', 5.95, 0.5), ('chime', 7.1, 0.6), ('whoosh', 7.2, 0.4), ('chime', 9.0, 0.7), ('cash', 9.1, 0.45), ('whoosh', 9.27, 0.5), ('click', 10.1, 0.5), ('click', 10.75, 0.5), ('chime', 10.8, 0.5), ('whoosh', 12.87, 0.5), ('chime', 15.5, 0.8), ('cash', 15.7, 0.45), ('whoosh', 16.15, 0.6), ('win', 16.3, 0.45)]:
     ekle(['-i', f'{SFX}/{f}.wav'], o, v)
 fcs = ';'.join(fc) + ';' + ''.join(lab) + f'amix=inputs={len(lab)}:normalize=0,alimiter=limit=0.95,atrim=0:{TOPLAM}[a]'
 subprocess.run([FF, '-y', '-v', 'error', '-i', tmpv, *ins, '-filter_complex', fcs, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', OUT], check=True)
