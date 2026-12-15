@@ -14,7 +14,7 @@ export const NATIVE = {
     },
   },
   revenuecat: {
-    iosApiKey: 'appl_XXXXXXXXXXXXXXXXXXXXXXXX',           // RevenueCat > Project > API keys
+    iosApiKey: 'appl_wETVHHGowRYIEHdAFGASBLLXpxw',           // RevenueCat > Project > API keys
     androidApiKey: 'goog_XXXXXXXXXXXXXXXXXXXXXXXX',
   },
   // Oyun ürün kimliği → mağaza ürün kimliği (App Store Connect / Play Console'da AYNEN bu adlarla oluştur)
