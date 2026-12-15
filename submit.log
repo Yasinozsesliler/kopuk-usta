@@ -1,0 +1,36 @@
+app 6846560283
+build 8 VALID
+version created 1.0.1
+version 0d34ff4a-5497-42ab-8eee-81dd9c2d1861 PREPARE_FOR_SUBMISSION
+whatsNew tr
+CHN zaten kapalı
+build attached
+iap com.ozsstudio.kopukusta.keys_l APPROVED
+iap com.ozsstudio.kopukusta.keys_s APPROVED
+iap com.ozsstudio.kopukusta.keys_m APPROVED
+iap com.ozsstudio.kopukusta.starter APPROVED
+iap com.ozsstudio.kopukusta.cash_l APPROVED
+iap com.ozsstudio.kopukusta.cash_s APPROVED
+iap com.ozsstudio.kopukusta.cash_m APPROVED
+iap com.ozsstudio.kopukusta.patron APPROVED
+iap com.ozsstudio.kopukusta.premium APPROVED
+iap com.ozsstudio.kopukusta.showroom APPROVED
+iap com.ozsstudio.kopukusta.tokyo APPROVED
+iap com.ozsstudio.kopukusta.ustakart APPROVED
+iap com.ozsstudio.kopukusta.usta APPROVED
+submission fb3c355e-75b2-4d41-9879-c4a546b989cd
+version added
+iap state com.ozsstudio.kopukusta.keys_l APPROVED
+iap state com.ozsstudio.kopukusta.keys_s APPROVED
+iap state com.ozsstudio.kopukusta.keys_m APPROVED
+iap state com.ozsstudio.kopukusta.starter APPROVED
+iap state com.ozsstudio.kopukusta.cash_l APPROVED
+iap state com.ozsstudio.kopukusta.cash_s APPROVED
+iap state com.ozsstudio.kopukusta.cash_m APPROVED
+iap state com.ozsstudio.kopukusta.patron APPROVED
+iap state com.ozsstudio.kopukusta.premium APPROVED
+iap state com.ozsstudio.kopukusta.showroom APPROVED
+iap state com.ozsstudio.kopukusta.tokyo APPROVED
+iap state com.ozsstudio.kopukusta.ustakart APPROVED
+iap state com.ozsstudio.kopukusta.usta APPROVED
+SUBMITTED WAITING_FOR_REVIEW
